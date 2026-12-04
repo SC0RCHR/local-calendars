@@ -105,16 +105,16 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261206T130000
 DTEND;TZID=America/New_York:20261206T160000
-DTSTAMP:20260902T111358Z
+DTSTAMP:20261203T175906Z
 CREATED:20240323T132842Z
-LAST-MODIFIED:20260902T111358Z
+LAST-MODIFIED:20261203T175906Z
 UID:10001234-1796562000-1796572800@vanishbeer.com
-SUMMARY:The Brewed Band
+SUMMARY:The Brewed
 DESCRIPTION:Local 4-piece band covering rock and pop hits from the 60’s to today. Covering everything from the Beatles to Metallica.
 URL:https://vanishbeer.com/event/the-brewed-band/2026-12-06/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2024/03/brewed.jpeg
+ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2024/03/image.png
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261211T170000
@@ -243,6 +243,20 @@ CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/hubie.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261227T130000
+DTEND;TZID=America/New_York:20261227T160000
+DTSTAMP:20261203T165334Z
+CREATED:20260329T155729Z
+LAST-MODIFIED:20261203T165334Z
+UID:10001314-1798376400-1798387200@vanishbeer.com
+SUMMARY:John Benjamin
+DESCRIPTION:John Benjamin is a touring acoustic artist and songwriter with a rich\, soulful sound that blends heartfelt vocals with expressive\, roots-driven guitar work. His music creates an intimate\, authentic vibe that connects deeply with every room he plays. He has a very large repertoire of great country\, rock & pop covers\, along with his new album “Tenfold” he just recorded with top tier Nashville studio musicians.
+URL:https://vanishbeer.com/event/john-benjamin/2026-12-27/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/03/20AC3A8D-FFD7-4603-98F2-A46B0D838272.jpeg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T220000
 DTSTAMP:20260902T113232Z
@@ -285,6 +299,20 @@ CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/11/IMG_3473-scaled.jpeg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270109T130000
+DTEND;TZID=America/New_York:20270109T160000
+DTSTAMP:20261203T180654Z
+CREATED:20241017T164159Z
+LAST-MODIFIED:20261203T180654Z
+UID:10001331-1799499600-1799510400@vanishbeer.com
+SUMMARY:Film at Eleven
+DESCRIPTION:One of the DC area’s premiere rock cover bands playing a unique mix of Classic Rock\, 80’s & 90’s Alternative\, Modern Rock\, Country\, Blues and Current Hits.
+URL:https://vanishbeer.com/event/film-at-eleven/2027-01-09/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2024/10/film.jpeg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T160000
 DTSTAMP:20261101T223739Z
@@ -311,6 +339,20 @@ URL:https://vanishbeer.com/event/dennis-wayland-2/2027-01-17/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/235736599_4302739459805233_7896262456355643394_n.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270118T130000
+DTEND;TZID=America/New_York:20270118T160000
+DTSTAMP:20261203T181210Z
+CREATED:20250204T200340Z
+LAST-MODIFIED:20261203T181210Z
+UID:10001335-1800277200-1800288000@vanishbeer.com
+SUMMARY:Adam Forbes
+DESCRIPTION:A regular in the DC area music scene playing your favorite road trip tunes.
+URL:https://vanishbeer.com/event/adam-forbes/2027-01-18/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2025/02/Promo-Photo-Adam-Forbes.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270123T130000
@@ -369,6 +411,20 @@ CATEGORIES:Music
 ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2024/06/IMN-Male-Country-Artist-of-2023-sm.png
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270212T170000
+DTEND;TZID=America/New_York:20270212T200000
+DTSTAMP:20261203T175547Z
+CREATED:20250328T201607Z
+LAST-MODIFIED:20261203T175547Z
+UID:10001323-1802451600-1802462400@vanishbeer.com
+SUMMARY:Gary Palumbo
+DESCRIPTION:Local musician playing acoustic. Style ranges from country to pop with a lot of well known top chart sing-a-longs. Great set to get your weekend started.
+URL:https://vanishbeer.com/event/gary-palumbo-2/2027-02-12/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/gary.jpg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270213T130000
 DTEND;TZID=America/New_York:20270213T160000
 DTSTAMP:20261101T142406Z
@@ -413,9 +469,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270226T170000
 DTEND;TZID=America/New_York:20270226T200000
-DTSTAMP:20261101T190438Z
+DTSTAMP:20261203T165334Z
 CREATED:20260329T155729Z
-LAST-MODIFIED:20261101T190438Z
+LAST-MODIFIED:20261203T165334Z
 UID:10001265-1803661200-1803672000@vanishbeer.com
 SUMMARY:John Benjamin
 DESCRIPTION:John Benjamin is a touring acoustic artist and songwriter with a rich\, soulful sound that blends heartfelt vocals with expressive\, roots-driven guitar work. His music creates an intimate\, authentic vibe that connects deeply with every room he plays. He has a very large repertoire of great country\, rock & pop covers\, along with his new album “Tenfold” he just recorded with top tier Nashville studio musicians.
@@ -423,61 +479,5 @@ URL:https://vanishbeer.com/event/john-benjamin/2027-02-26/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/03/20AC3A8D-FFD7-4603-98F2-A46B0D838272.jpeg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270305T170000
-DTEND;TZID=America/New_York:20270305T200000
-DTSTAMP:20261101T223548Z
-CREATED:20261101T215216Z
-LAST-MODIFIED:20261101T223548Z
-UID:10001276-1804266000-1804276800@vanishbeer.com
-SUMMARY:Chris Ellis
-DESCRIPTION:Based in Westminster\, MD\, Chris Ellis is a solo musician who fuses elements of rock and folk together. His performances showcase banjo\, guitar\, and vocals. This creates an eclectic mix with a raw yet melodic sound.
-URL:https://vanishbeer.com/event/chris-ellis/2027-03-05/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/11/IMG_3473-scaled.jpeg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270307T130000
-DTEND;TZID=America/New_York:20270307T160000
-DTSTAMP:20261106T125545Z
-CREATED:20251126T125304Z
-LAST-MODIFIED:20261106T125545Z
-UID:10001295-1804424400-1804435200@vanishbeer.com
-SUMMARY:2 of the Four
-DESCRIPTION:High energy acoustics and sweet harmonies are interjected into a crowd inspired playlist. If you’re not having fun with these two\, Check your pulse!
-URL:https://vanishbeer.com/event/2-of-the-four-2/2027-03-07/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2022/01/2.4.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270314T130000
-DTEND;TZID=America/New_York:20270314T160000
-DTSTAMP:20261101T153747Z
-CREATED:20211209T115803Z
-LAST-MODIFIED:20261101T153747Z
-UID:10001260-1805029200-1805040000@vanishbeer.com
-SUMMARY:Scott Kurt
-DESCRIPTION:Country Music artist who splits his time between Virginia and Nashville
-URL:https://vanishbeer.com/event/scott-kurt-band/2027-03-14/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/123054066_2872835249661627_1045073759124453196_n.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270321T130000
-DTEND;TZID=America/New_York:20270321T160000
-DTSTAMP:20261101T142843Z
-CREATED:20240323T133430Z
-LAST-MODIFIED:20261101T142843Z
-UID:10001255-1805634000-1805644800@vanishbeer.com
-SUMMARY:Freddie Long
-DESCRIPTION:Freddie Long\, a local favorite playing a broad mix of popular music on piano/guitar/vocals with an occasional original sprinkled in\, including classic pop/rock\, 80s/90s/00s\, top 40\, r&b\, country\, and more.
-URL:https://vanishbeer.com/event/freddie-long/2027-03-21/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2024/03/82342848_10100266390349117_7593451679102533632_n.jpg
 END:VEVENT
 END:VCALENDAR

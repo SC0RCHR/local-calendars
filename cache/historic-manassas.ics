@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Historic Manassas, Inc - ECPv6.18.5//NONSGML v1.0//EN
+PRODID:-//Historic Manassas, Inc - ECPv6.18.5.1//NONSGML v1.0//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Historic Manassas, Inc
@@ -120,20 +120,6 @@ ATTACH;FMTTYPE=image/webp:https://historicmanassas.org/wp-content/uploads/2026/1
 GEO:38.792244;-77.511522
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261205T080000
-DTEND;TZID=America/New_York:20261205T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006377-1796457600-1796475600@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2026-12-05/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T123000
 DTSTAMP:20261112T210305Z
@@ -195,20 +181,6 @@ ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2023/0
 ORGANIZER;CN="Grounds Central Station":MAILTO:browermt@live.com
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261212T080000
-DTEND;TZID=America/New_York:20261212T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006378-1797062400-1797080400@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2026-12-12/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T210000
 DTSTAMP:20261124T195517Z
@@ -222,48 +194,6 @@ LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street
 CATEGORIES:Arts,Date Night,Food Event,Holiday,Live Music & Entertainment,Theater,Winter Holiday
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/11/Ticket-Graphic.png
 ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261219T080000
-DTEND;TZID=America/New_York:20261219T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006379-1797667200-1797685200@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2026-12-19/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261226T080000
-DTEND;TZID=America/New_York:20261226T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006380-1798272000-1798290000@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2026-12-26/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270102T080000
-DTEND;TZID=America/New_York:20270102T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006381-1798876800-1798894800@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-01-02/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270108T180000
@@ -281,20 +211,6 @@ ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2023/0
 ORGANIZER;CN="Grounds Central Station":MAILTO:browermt@live.com
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270109T080000
-DTEND;TZID=America/New_York:20270109T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006382-1799481600-1799499600@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-01-09/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T210000
 DTSTAMP:20261030T195455Z
@@ -309,18 +225,17 @@ ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10
 ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270116T080000
-DTEND;TZID=America/New_York:20270116T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006383-1800086400-1800104400@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-01-16/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007022-1800093600-1800108000@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-01-16/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270116T140000
@@ -365,46 +280,43 @@ ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10
 ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270123T080000
-DTEND;TZID=America/New_York:20270123T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006384-1800691200-1800709200@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-01-23/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007023-1800698400-1800712800@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-01-23/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270130T080000
-DTEND;TZID=America/New_York:20270130T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006385-1801296000-1801314000@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-01-30/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
+DTSTART;TZID=America/New_York:20270130T100000
+DTEND;TZID=America/New_York:20270130T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007024-1801303200-1801317600@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-01-30/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270206T080000
-DTEND;TZID=America/New_York:20270206T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006386-1801900800-1801918800@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-02-06/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
+DTSTART;TZID=America/New_York:20270206T100000
+DTEND;TZID=America/New_York:20270206T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007025-1801908000-1801922400@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-02-06/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270207T130000
@@ -435,32 +347,30 @@ ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2023/0
 ORGANIZER;CN="Grounds Central Station":MAILTO:browermt@live.com
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270213T080000
-DTEND;TZID=America/New_York:20270213T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006387-1802505600-1802523600@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-02-13/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
+DTSTART;TZID=America/New_York:20270213T100000
+DTEND;TZID=America/New_York:20270213T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007026-1802512800-1802527200@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-02-13/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270220T080000
-DTEND;TZID=America/New_York:20270220T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006388-1803110400-1803128400@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-02-20/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
+DTSTART;TZID=America/New_York:20270220T100000
+DTEND;TZID=America/New_York:20270220T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007027-1803117600-1803132000@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-02-20/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270226T193000
@@ -478,17 +388,104 @@ ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10
 ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270227T080000
-DTEND;TZID=America/New_York:20270227T130000
-DTSTAMP:20260630T205410Z
-CREATED:20260406T225222Z
-LAST-MODIFIED:20260630T205410Z
-UID:10006389-1803715200-1803733200@historicmanassas.org
-SUMMARY:Historic Manassas Farmers Market (Saturdays)
-DESCRIPTION:The Historic Manassas Farmers Market Has Returned!  \nJoin us rain or shine every Thursday and Saturday and stock up on farm-fresh produce\, local meats & cheeses\, baked goods\, artisan crafts\, and more! And even more good news! Use SNAP/EBT at the market and get FREE fruits & vegetables through our SNAP & Virginia Fresh Match program. \nVisit https://historicmanassas.org/farmers-market/ for vendor lineups\, programming\, and performers\, and follow Historic Manassas Farmers Market on Facebook and Instagram for updates. \n📅 Saturdays | April 11 – November 21⏰ 8 AM – 1 PM📍 Commuter Lot\, 9024 Prince William St.\, Manassas\, VA \n📅 Thursdays | April 9 – October 29⏰ 8 AM – 1 PM📍 Harris Pavilion\, 9201 Center St.\, Manassas\, VA
-URL:https://historicmanassas.org/event/historic-manassas-farmers-market-saturdays/2027-02-27/
-LOCATION:9024 Prince William St. Manassas\, VA. 20110\, 9024 Prince William St.\, Manassas\, Virginia\, 20110\, United States
-CATEGORIES:Family Friendly,Farmers' Market
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/01/HMI-FM-General-Info-Web.png
+DTSTART;TZID=America/New_York:20270227T100000
+DTEND;TZID=America/New_York:20270227T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007028-1803722400-1803736800@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-02-27/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270227T193000
+DTEND;TZID=America/New_York:20270227T213000
+DTSTAMP:20261030T195635Z
+CREATED:20261030T195635Z
+LAST-MODIFIED:20261030T195635Z
+UID:10006967-1803756600-1803763800@historicmanassas.org
+SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
+DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
+URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-02-27/
+LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
+CATEGORIES:Theater
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
+ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270228T140000
+DTEND;TZID=America/New_York:20270228T160000
+DTSTAMP:20261030T195635Z
+CREATED:20261030T195635Z
+LAST-MODIFIED:20261030T195635Z
+UID:10006968-1803823200-1803830400@historicmanassas.org
+SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
+DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
+URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-02-28/
+LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
+CATEGORIES:Theater
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
+ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270306T100000
+DTEND;TZID=America/New_York:20270306T140000
+DTSTAMP:20261203T154945Z
+CREATED:20261203T151547Z
+LAST-MODIFIED:20261203T154945Z
+UID:10007029-1804327200-1804341600@historicmanassas.org
+SUMMARY:Winter Market
+DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
+URL:https://historicmanassas.org/event/winter-market/2027-03-06/
+LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270306T140000
+DTEND;TZID=America/New_York:20270306T160000
+DTSTAMP:20261030T195635Z
+CREATED:20261030T195635Z
+LAST-MODIFIED:20261030T195635Z
+UID:10006969-1804341600-1804348800@historicmanassas.org
+SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
+DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
+URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-06/1/
+LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
+CATEGORIES:Theater
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
+ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270306T193000
+DTEND;TZID=America/New_York:20270306T213000
+DTSTAMP:20261030T195635Z
+CREATED:20261030T195635Z
+LAST-MODIFIED:20261030T195635Z
+UID:10006970-1804361400-1804368600@historicmanassas.org
+SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
+DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
+URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-06/2/
+LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
+CATEGORIES:Theater
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
+ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270307T140000
+DTEND;TZID=America/New_York:20270307T160000
+DTSTAMP:20261030T195635Z
+CREATED:20261030T195635Z
+LAST-MODIFIED:20261030T195635Z
+UID:10006971-1804428000-1804435200@historicmanassas.org
+SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
+DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
+URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-07/
+LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
+CATEGORIES:Theater
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
+ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
 END:VEVENT
 END:VCALENDAR
