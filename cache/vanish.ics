@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Vanish Farmwoods Brewery - ECPv6.18.5//NONSGML v1.0//EN
+PRODID:-//Vanish Farmwoods Brewery - ECPv6.18.5.1//NONSGML v1.0//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vanish Farmwoods Brewery
@@ -61,20 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261204T170000
-DTEND;TZID=America/New_York:20261204T200000
-DTSTAMP:20261101T223548Z
-CREATED:20261101T215216Z
-LAST-MODIFIED:20261101T223548Z
-UID:10001274-1796403600-1796414400@vanishbeer.com
-SUMMARY:Chris Ellis
-DESCRIPTION:Based in Westminster\, MD\, Chris Ellis is a solo musician who fuses elements of rock and folk together. His performances showcase banjo\, guitar\, and vocals. This creates an eclectic mix with a raw yet melodic sound.
-URL:https://vanishbeer.com/event/chris-ellis/2026-12-04/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/11/IMG_3473-scaled.jpeg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261205T130000
 DTEND;TZID=America/New_York:20261205T160000
 DTSTAMP:20260902T111113Z
@@ -119,9 +105,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261211T170000
 DTEND;TZID=America/New_York:20261211T200000
-DTSTAMP:20260901T184711Z
+DTSTAMP:20261204T142102Z
 CREATED:20260901T184711Z
-LAST-MODIFIED:20260901T184711Z
+LAST-MODIFIED:20261204T142102Z
 UID:10001223-1797008400-1797019200@vanishbeer.com
 SUMMARY:Curtis Tyler
 DESCRIPTION:Curtis Tyler is a local musician bringing your favorite songs to the stage. Playing solo acoustic versions of country\, pop\, and rock hits spanning the decades—something for everyone to sing along to.
@@ -175,9 +161,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261218T170000
 DTEND;TZID=America/New_York:20261218T200000
-DTSTAMP:20260902T105312Z
+DTSTAMP:20261205T122821Z
 CREATED:20260901T184150Z
-LAST-MODIFIED:20260902T105312Z
+LAST-MODIFIED:20261205T122821Z
 UID:10001231-1797613200-1797624000@vanishbeer.com
 SUMMARY:Jeremy Fox
 DESCRIPTION:A local country and classic rock musician who has been playing all over NOVA since 2021. Come and support local\, live music tonight.
@@ -231,9 +217,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261226T130000
 DTEND;TZID=America/New_York:20261226T160000
-DTSTAMP:20261127T151831Z
+DTSTAMP:20261205T121526Z
 CREATED:20211229T233019Z
-LAST-MODIFIED:20261127T151831Z
+LAST-MODIFIED:20261205T121526Z
 UID:10001268-1798290000-1798300800@vanishbeer.com
 SUMMARY:Hubie G & The Lost Corner Vagabonds
 DESCRIPTION:Music is full of emotion and honesty. Whether it’s rock\, country\, R&B\, or a heartfelt ballad\, The Lost Corner Vagabonds dig deep to reach those places that feel like home.
@@ -285,11 +271,25 @@ CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2023/03/337376877_593442576032205_1026438779307422729_n.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T160000
+DTSTAMP:20261204T123022Z
+CREATED:20261204T123022Z
+LAST-MODIFIED:20261204T123022Z
+UID:10001343-1798981200-1798992000@vanishbeer.com
+SUMMARY:Cramer & Vitale
+DESCRIPTION:Rock on with this dynamic duo Cramer & Vitale
+URL:https://vanishbeer.com/event/cramer-vitale/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/12/image0-1.jpeg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270108T170000
 DTEND;TZID=America/New_York:20270108T200000
-DTSTAMP:20261101T223548Z
+DTSTAMP:20261205T123324Z
 CREATED:20261101T215216Z
-LAST-MODIFIED:20261101T223548Z
+LAST-MODIFIED:20261205T123324Z
 UID:10001275-1799427600-1799438400@vanishbeer.com
 SUMMARY:Chris Ellis
 DESCRIPTION:Based in Westminster\, MD\, Chris Ellis is a solo musician who fuses elements of rock and folk together. His performances showcase banjo\, guitar\, and vocals. This creates an eclectic mix with a raw yet melodic sound.
@@ -301,9 +301,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T160000
-DTSTAMP:20261203T180654Z
+DTSTAMP:20261204T115506Z
 CREATED:20241017T164159Z
-LAST-MODIFIED:20261203T180654Z
+LAST-MODIFIED:20261204T115506Z
 UID:10001331-1799499600-1799510400@vanishbeer.com
 SUMMARY:Film at Eleven
 DESCRIPTION:One of the DC area’s premiere rock cover bands playing a unique mix of Classic Rock\, 80’s & 90’s Alternative\, Modern Rock\, Country\, Blues and Current Hits.
@@ -325,6 +325,34 @@ URL:https://vanishbeer.com/event/herb-hanson/2027-01-10/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2024/01/201202_parkslope-003-scaled.jpeg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270115T170000
+DTEND;TZID=America/New_York:20270115T200000
+DTSTAMP:20261204T132413Z
+CREATED:20260901T183108Z
+LAST-MODIFIED:20261204T132413Z
+UID:10001344-1800032400-1800043200@vanishbeer.com
+SUMMARY:Tony Wilkins
+DESCRIPTION:Local DMV musician Tony Wilkins of the band Undertone puts his own unique spin on a mixed genre of some of your favorite acoustic covers along with some of his own original songs.
+URL:https://vanishbeer.com/event/tony-wilkins/2027-01-15/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/09/att.KbG9kgHOwRCNGQxU3F6nCANDKJdO6MVgF7l1DzseR4I.jpeg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270116T130000
+DTEND;TZID=America/New_York:20270116T160000
+DTSTAMP:20261205T121752Z
+CREATED:20220115T115433Z
+LAST-MODIFIED:20261205T121752Z
+UID:10001358-1800104400-1800115200@vanishbeer.com
+SUMMARY:Summer & Eric Acoustic Duo
+DESCRIPTION:We are an acoustic duo from Northern Virginia. We play an array of music from all genres that spans the past 4 decades. There is always something for everyone! We love the challenge of taking a song\, making it acoustic that is rich with percussion\, rhythm and harmonies.
+URL:https://vanishbeer.com/event/summer-eric-acoustic-duo/2027-01-16/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2022/01/image_50425089-scaled.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270117T130000
@@ -355,6 +383,20 @@ CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2025/02/Promo-Photo-Adam-Forbes.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270122T170000
+DTEND;TZID=America/New_York:20270122T200000
+DTSTAMP:20261205T134504Z
+CREATED:20261205T134504Z
+LAST-MODIFIED:20261205T134504Z
+UID:10001374-1800637200-1800648000@vanishbeer.com
+SUMMARY:John Wysong
+DESCRIPTION:Although rooted in the blues\, John Wysong’s innovative music thoroughly and gracefully glides throughout the annals of popular music\, touching on folk\, Avant Garde\, pop\, hard rock\, and country.
+URL:https://vanishbeer.com/event/john-wysong-2/2027-01-22/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/12/john.jpg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270123T130000
 DTEND;TZID=America/New_York:20270123T160000
 DTSTAMP:20261101T154256Z
@@ -383,6 +425,34 @@ CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/123054066_2872835249661627_1045073759124453196_n.jpg
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270129T170000
+DTEND;TZID=America/New_York:20270129T200000
+DTSTAMP:20261204T142102Z
+CREATED:20260901T184711Z
+LAST-MODIFIED:20261204T142102Z
+UID:10001347-1801242000-1801252800@vanishbeer.com
+SUMMARY:Curtis Tyler
+DESCRIPTION:Curtis Tyler is a local musician bringing your favorite songs to the stage. Playing solo acoustic versions of country\, pop\, and rock hits spanning the decades—something for everyone to sing along to.
+URL:https://vanishbeer.com/event/curtis-tyler/2027-01-29/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/09/24974.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270130T130000
+DTEND;TZID=America/New_York:20270130T160000
+DTSTAMP:20261205T121526Z
+CREATED:20211229T233019Z
+LAST-MODIFIED:20261205T121526Z
+UID:10001354-1801314000-1801324800@vanishbeer.com
+SUMMARY:Hubie G & The Lost Corner Vagabonds
+DESCRIPTION:Music is full of emotion and honesty. Whether it’s rock\, country\, R&B\, or a heartfelt ballad\, The Lost Corner Vagabonds dig deep to reach those places that feel like home.
+URL:https://vanishbeer.com/event/hubie-g-the-lost-corner-vagabonds/2027-01-30/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/hubie.jpg
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270131T130000
 DTEND;TZID=America/New_York:20270131T160000
 DTSTAMP:20261101T142843Z
@@ -397,87 +467,17 @@ CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2024/03/82342848_10100266390349117_7593451679102533632_n.jpg
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270206T130000
-DTEND;TZID=America/New_York:20270206T160000
-DTSTAMP:20261101T142122Z
-CREATED:20240622T105209Z
-LAST-MODIFIED:20261101T142122Z
-UID:10001247-1801918800-1801929600@vanishbeer.com
-SUMMARY:Mike Kuster Band
-DESCRIPTION:Raised in Frederick County\, Mike Kuster\, the epitome of a country troubadour\, channels the essence of the American heartland through his music. Wth a voice as smooth as aged bourbon and lyrics that ring with sincerity\, Kuster’s songs weave tales of love\, loss\, and the timeless experiences of everyday life. Influenced by icons like Hank Williams\, Johnny Cash\, and Merle Haggard\, his music seamlessly blends traditional country storytelling with a contemporary flair\, capturing the essence of both past and present.
-URL:https://vanishbeer.com/event/mike-kuster-band/2027-02-06/
+DTSTART;TZID=America/New_York:20270205T170000
+DTEND;TZID=America/New_York:20270205T200000
+DTSTAMP:20261205T134504Z
+CREATED:20261205T134504Z
+LAST-MODIFIED:20261205T134504Z
+UID:10001375-1801846800-1801857600@vanishbeer.com
+SUMMARY:John Wysong
+DESCRIPTION:Although rooted in the blues\, John Wysong’s innovative music thoroughly and gracefully glides throughout the annals of popular music\, touching on folk\, Avant Garde\, pop\, hard rock\, and country.
+URL:https://vanishbeer.com/event/john-wysong-2/2027-02-05/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
-ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2024/06/IMN-Male-Country-Artist-of-2023-sm.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270212T170000
-DTEND;TZID=America/New_York:20270212T200000
-DTSTAMP:20261203T175547Z
-CREATED:20250328T201607Z
-LAST-MODIFIED:20261203T175547Z
-UID:10001323-1802451600-1802462400@vanishbeer.com
-SUMMARY:Gary Palumbo
-DESCRIPTION:Local musician playing acoustic. Style ranges from country to pop with a lot of well known top chart sing-a-longs. Great set to get your weekend started.
-URL:https://vanishbeer.com/event/gary-palumbo-2/2027-02-12/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/gary.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270213T130000
-DTEND;TZID=America/New_York:20270213T160000
-DTSTAMP:20261101T142406Z
-CREATED:20220311T125951Z
-LAST-MODIFIED:20261101T142406Z
-UID:10001250-1802523600-1802534400@vanishbeer.com
-SUMMARY:New Legacy Blues
-DESCRIPTION:New Legacy Blues was formed by seasoned musicians in the Washington DC metropolitan area to bring a modern sound to classic blues. \nThis four-piece unit delivers tight\, upbeat performances with songs drawn from the Chicago\, Memphis\, and Austin blues scenes. The band is committed to music that inspires the audience to listenâ€¦and get up and dance.
-URL:https://vanishbeer.com/event/new-legacy-blues/2027-02-13/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2022/03/NLB.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270220T130000
-DTEND;TZID=America/New_York:20270220T160000
-DTSTAMP:20261102T102504Z
-CREATED:20250427T121253Z
-LAST-MODIFIED:20261102T102504Z
-UID:10001278-1803128400-1803139200@vanishbeer.com
-SUMMARY:Royal Honey
-DESCRIPTION:Hailing from Front Royal\, VA\, Royal Honey delivers a dynamic mix of classic rock\, modern pop\, and a touch of country\, creating an electrifying sound that resonates with all audiences. Known for their high-energy performances\, they keep crowds engaged with a constantly evolving setlist that blends today’s hottest hits with timeless favorites. Fronted by powerhouse vocalist Josette\, the band features the expert musicianship of Don on lead guitar\, Alex on bass\, Jeff on keyboard and rhythm guitar\, and Nick driving the beat on drums. Their collective influences span from classic rock legends to modern pop icons\, ensuring a fresh yet familiar experience at every show. Regularly performing in bars and clubs across Northern Virginia\, Royal Honey is all about bringing something new to the stage\, keeping fans coming back for more. Whether it’s a rock anthem\, a chart-topping pop hit\, or a country favorite\, they deliver a sound that gets people moving.
-URL:https://vanishbeer.com/event/royal-honey/2027-02-20/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2025/04/rh-circle-logo.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270221T130000
-DTEND;TZID=America/New_York:20270221T160000
-DTSTAMP:20261101T214355Z
-CREATED:20211213T135131Z
-LAST-MODIFIED:20261101T214355Z
-UID:10001269-1803214800-1803225600@vanishbeer.com
-SUMMARY:Rob Hoey
-DESCRIPTION:Rob Hoey performs his versions of popular cover songs and deep cuts from present day artists back thru the 60’s. With vocals and a rhythmic style on acoustic guitar\, he blends multiple styles to deliver both the  cover songs and unique takes on some big hits. Kick back and listen\, or lean in and sing along. Cheers!
-URL:https://vanishbeer.com/event/rob-hoey/2027-02-21/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2021/12/90164427_103307431315781_3934246951452672000_n.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270226T170000
-DTEND;TZID=America/New_York:20270226T200000
-DTSTAMP:20261203T165334Z
-CREATED:20260329T155729Z
-LAST-MODIFIED:20261203T165334Z
-UID:10001265-1803661200-1803672000@vanishbeer.com
-SUMMARY:John Benjamin
-DESCRIPTION:John Benjamin is a touring acoustic artist and songwriter with a rich\, soulful sound that blends heartfelt vocals with expressive\, roots-driven guitar work. His music creates an intimate\, authentic vibe that connects deeply with every room he plays. He has a very large repertoire of great country\, rock & pop covers\, along with his new album “Tenfold” he just recorded with top tier Nashville studio musicians.
-URL:https://vanishbeer.com/event/john-benjamin/2027-02-26/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/03/20AC3A8D-FFD7-4603-98F2-A46B0D838272.jpeg
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/12/john.jpg
 END:VEVENT
 END:VCALENDAR

@@ -11,7 +11,7 @@ X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:America/New_York
 BEGIN:VTIMEZONE
 TZID:America/New_York
-COMMENT:This timezone only works from 2025-10-23 to 2029-12-18.
+COMMENT:This timezone only works from 2025-10-23 to 2029-12-21.
 BEGIN:DAYLIGHT
 DTSTART:20251023T000000
 TZNAME:EDT
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Monster Mash 2026
 DTSTART;TZID=America/New_York:20261024T130000
 DTEND;TZID=America/New_York:20261024T170000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:monster-mash-2026-2026-10-24@village-at-leesburg
 CATEGORIES:halloween,festival,family,kids
 DESCRIPTION:Their annual Halloween afternoon: professional pumpkin carving
@@ -55,7 +55,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261121T160000
 DTEND;TZID=America/New_York:20261121T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261121@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261122T160000
 DTEND;TZID=America/New_York:20261122T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261122@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -89,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261123T160000
 DTEND;TZID=America/New_York:20261123T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261123@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -106,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261124T160000
 DTEND;TZID=America/New_York:20261124T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261124@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -123,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261125T160000
 DTEND;TZID=America/New_York:20261125T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261125@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261126T160000
 DTEND;TZID=America/New_York:20261126T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261126@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -157,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Football Season at Anchor Bar
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8267-20261127@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/09/Anchor-Bar.png
@@ -176,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261127T160000
 DTEND;TZID=America/New_York:20261127T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261127@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Friday Night Live Music
 DTSTART;TZID=America/New_York:20261127T180000
 DTEND;TZID=America/New_York:20261127T200000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:7726-20261127@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  025/09/Live-Music.png
@@ -211,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261128T160000
 DTEND;TZID=America/New_York:20261128T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261128@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -228,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261129T160000
 DTEND;TZID=America/New_York:20261129T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261129@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261130T160000
 DTEND;TZID=America/New_York:20261130T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261130@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -262,7 +262,7 @@ BEGIN:VEVENT
 SUMMARY:$5 Bargain Tuesdays at Phoenix Theatres
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8112-20261201@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/06/400x400-Event-Page.png
@@ -281,7 +281,7 @@ BEGIN:VEVENT
 SUMMARY:Football Season at Anchor Bar
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8267-20261201@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/09/Anchor-Bar.png
@@ -300,7 +300,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261201T160000
 DTEND;TZID=America/New_York:20261201T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261201@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -317,7 +317,7 @@ BEGIN:VEVENT
 SUMMARY:Football Season at Anchor Bar
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8267-20261202@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/09/Anchor-Bar.png
@@ -336,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261202T160000
 DTEND;TZID=America/New_York:20261202T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261202@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -353,7 +353,7 @@ BEGIN:VEVENT
 SUMMARY:Football Season at Anchor Bar
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8267-20261203@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/09/Anchor-Bar.png
@@ -372,7 +372,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261203T160000
 DTEND;TZID=America/New_York:20261203T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261203@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -389,7 +389,7 @@ BEGIN:VEVENT
 SUMMARY:Football Season at Anchor Bar
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8267-20261204@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/09/Anchor-Bar.png
@@ -408,7 +408,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261204T160000
 DTEND;TZID=America/New_York:20261204T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261204@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -425,7 +425,7 @@ BEGIN:VEVENT
 SUMMARY:Friday Night Live Music
 DTSTART;TZID=America/New_York:20261204T180000
 DTEND;TZID=America/New_York:20261204T200000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:7726-20261204@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  025/09/Live-Music.png
@@ -443,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Daily Tree Shows
 DTSTART;TZID=America/New_York:20261205T160000
 DTEND;TZID=America/New_York:20261205T210000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8427-20261205@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
@@ -460,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Saturday Santa Visits
 DTSTART;TZID=America/New_York:20261205T160000
 DTEND;TZID=America/New_York:20261205T180000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8400-20261205@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Santa-Visits_EventStyle1_400Ã400.png
@@ -478,7 +478,7 @@ BEGIN:VEVENT
 SUMMARY:Sensory Santa Visits
 DTSTART;TZID=America/New_York:20261206T090000
 DTEND;TZID=America/New_York:20261206T120000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8425-20261206@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Sensory-Santa-Visits_EventStyle1_400Ã400.png
@@ -496,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:Storytime with Mrs. Claus
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T120000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8402-20261206@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Story-Time_EventStyle1_400Ã400.png
@@ -511,11 +511,47 @@ TRANSP:TRANSPARENT
 URL:https://www.villageatleesburg.com/events/storytime-with-mrs-claus-6/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Daily Tree Shows
+DTSTART;TZID=America/New_York:20261206T160000
+DTEND;TZID=America/New_York:20261206T210000
+DTSTAMP:20261205T143354Z
+UID:8427-20261206@village-at-leesburg
+ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
+ 026/11/2026_Tree-Schedule_EventStyle1_400Ã400.png
+CATEGORIES:event
+DESCRIPTION:Join us daily for our holiday tree shows in the Plaza from 4:0
+ 0-9:00pm at the top of every hour! Grab your friends and family\, and...\n
+ \nDetails: https://www.villageatleesburg.com/events/daily-tree-shows-4/
+LOCATION:Village at Leesburg\, 1602 Village Market Blvd SE\, Leesburg\, VA
+  20175
+TRANSP:TRANSPARENT
+URL:https://www.villageatleesburg.com/events/daily-tree-shows-4/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Football Season at Anchor Bar
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8267-20261207@village-at-leesburg
+ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
+ 026/09/Anchor-Bar.png
+CATEGORIES:event,routine
+DESCRIPTION:Football season is BACK and Anchor Bar has you covered for all
+  college and professional games! Enjoy legendary wings\, cold drinks\, mul
+ tiple TVs (all the...\n\nDetails: https://www.villageatleesburg.com/events
+ /football-season-at-anchor-bar/
+LOCATION:Village at Leesburg\, 1602 Village Market Blvd SE\, Leesburg\, VA
+  20175
+TRANSP:TRANSPARENT
+URL:https://www.villageatleesburg.com/events/football-season-at-anchor-bar
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Football Season at Anchor Bar
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261205T143354Z
+UID:8267-20261208@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/09/Anchor-Bar.png
 CATEGORIES:event,routine
@@ -533,7 +569,7 @@ BEGIN:VEVENT
 SUMMARY:$5 Bargain Tuesdays at Phoenix Theatres
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8112-20261208@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/06/400x400-Event-Page.png
@@ -552,7 +588,7 @@ BEGIN:VEVENT
 SUMMARY:Friday Night Live Music
 DTSTART;TZID=America/New_York:20261211T180000
 DTEND;TZID=America/New_York:20261211T200000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:7726-20261211@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  025/09/Live-Music.png
@@ -570,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:Grinch Brunch at The Conche
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T140000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8433-20261212@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/Seats-Are-Going-Fast.-Hes-Not-Waiting.jpg
@@ -588,7 +624,7 @@ BEGIN:VEVENT
 SUMMARY:Saturday Santa Visits
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T180000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8400-20261212@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Santa-Visits_EventStyle1_400Ã400.png
@@ -606,7 +642,7 @@ BEGIN:VEVENT
 SUMMARY:Sensory Santa Visits
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T120000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8425-20261213@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Sensory-Santa-Visits_EventStyle1_400Ã400.png
@@ -624,7 +660,7 @@ BEGIN:VEVENT
 SUMMARY:Storytime with Mrs. Claus
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T120000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8402-20261213@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/2026_Story-Time_EventStyle1_400Ã400.png
@@ -642,7 +678,7 @@ BEGIN:VEVENT
 SUMMARY:Grinch Brunch at The Conche
 DTSTART;TZID=America/New_York:20261213T110000
 DTEND;TZID=America/New_York:20261213T140000
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8433-20261213@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/11/Seats-Are-Going-Fast.-Hes-Not-Waiting.jpg
@@ -660,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:$5 Bargain Tuesdays at Phoenix Theatres
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261204T061147Z
+DTSTAMP:20261205T143354Z
 UID:8112-20261215@village-at-leesburg
 ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
  026/06/400x400-Event-Page.png
@@ -674,5 +710,23 @@ LOCATION:Village at Leesburg\, 1602 Village Market Blvd SE\, Leesburg\, VA
 TRANSP:TRANSPARENT
 URL:https://www.villageatleesburg.com/events/5-bargain-tuesdays-at-phoenix
  -theatres/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Friday Night Live Music
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T200000
+DTSTAMP:20261205T143354Z
+UID:7726-20261218@village-at-leesburg
+ATTACH;FMTTYPE=image/jpeg:https://www.villageatleesburg.com/media/v1/406/2
+ 025/09/Live-Music.png
+CATEGORIES:event,routine
+DESCRIPTION:Join Anchor Bar for unforgettable Friday evenings! Fridays at 
+ 6 PM\, come to Anchor Bar and enjoy live music featuring talented local ar
+ tists every week....\n\nDetails: https://www.villageatleesburg.com/events/
+ friday-night-live-music/
+LOCATION:Village at Leesburg\, 1602 Village Market Blvd SE\, Leesburg\, VA
+  20175
+TRANSP:TRANSPARENT
+URL:https://www.villageatleesburg.com/events/friday-night-live-music/
 END:VEVENT
 END:VCALENDAR

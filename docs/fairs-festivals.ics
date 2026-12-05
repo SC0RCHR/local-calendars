@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Great Country Farms Fall Pumpkin Harvest Festival
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-DTSTAMP:20261126T152933Z
+DTSTAMP:20261205T143403Z
 UID:great-country-farms-fall-pumpkin-harvest-festival-2026-09-19@fairs-fes
  tivals
 RRULE:FREQ=WEEKLY;UNTIL=20261101T035900Z;BYDAY=SA,SU
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:Cox Farms Fall Festival
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-DTSTAMP:20261126T152933Z
+DTSTAMP:20261205T143403Z
 UID:cox-farms-fall-festival-2026-09-19@fairs-festivals
 RRULE:FREQ=WEEKLY;UNTIL=20261109T045900Z;BYDAY=SA,SU
 CATEGORIES:fall,pumpkin,festival,farm,family
@@ -69,25 +69,10 @@ TRANSP:TRANSPARENT
 URL:https://coxfarmsva.com/fall-festival/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:State Fair of Virginia
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20261005
-DTSTAMP:20261126T152933Z
-UID:state-fair-of-virginia-2026-09-25@fairs-festivals
-CATEGORIES:fair,family
-DESCRIPTION:The state fair: 4-H and FFA agricultural exhibits\, rides and 
- midway\, live concerts\, monster trucks\, classic fair food. Gates Fri-Sat
-  10am-10pm\, Sun-Thu 10am-9pm. About 1h45m from Leesburg\; advance tickets
-  are cheaper.\n\nMore info: https://www.statefairva.org/
-LOCATION:Meadow Event Park\, 13191 Dawn Blvd\, Doswell\, VA 23047
-TRANSP:TRANSPARENT
-URL:https://www.statefairva.org/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fields of Fear at Cox Farms (haunted\, older kids/teens)
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
-DTSTAMP:20261126T152933Z
+DTSTAMP:20261205T143403Z
 UID:fields-of-fear-at-cox-farms-haunted-older-kids-teens-2026-09-25@fairs-
  festivals
 RRULE:FREQ=WEEKLY;UNTIL=20261108T045900Z;BYDAY=FR,SA
@@ -104,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Temple Hall Farm Fall Days (pumpkin patch & flower fields)
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
-DTSTAMP:20261126T152933Z
+DTSTAMP:20261205T143403Z
 UID:temple-hall-farm-fall-days-pumpkin-patch-flower-fields-2026-09-26@fair
  s-festivals
 RRULE:FREQ=WEEKLY;UNTIL=20261104T045900Z;BYDAY=SA,SU
@@ -122,25 +107,10 @@ URL:https://www.novaparks.com/events/temple-hall-farm-pumpkin-patch-sunflo
  wer-fields
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Waterford Fair
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261005
-DTSTAMP:20261126T152933Z
-UID:waterford-fair-2026-10-02@fairs-festivals
-CATEGORIES:fair,festival,family
-DESCRIPTION:Three-day fall festival in the historic village\, 10am to 5pm 
- daily: 85+ juried heritage and contemporary craft artisans\, living histor
- ians\, historic home tours\, juried art exhibition\, regional food and dri
- nk\, music.\n\nMore info: https://www.waterfordfairva.org/
-LOCATION:Waterford Foundation\, 40222 Fairfax St\, Waterford\, VA 20197
-TRANSP:TRANSPARENT
-URL:https://www.waterfordfairva.org/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Christmas in Middleburg
 DTSTART;TZID=America/New_York:20261205T110000
 DTEND;TZID=America/New_York:20261205T160000
-DTSTAMP:20261126T152933Z
+DTSTAMP:20261205T143403Z
 UID:christmas-in-middleburg-2026-12-05@fairs-festivals
 CATEGORIES:christmas,parade,festival,family,kids,tree lighting
 DESCRIPTION:The town's all-day Christmas festival\, rain or shine. The Mid
