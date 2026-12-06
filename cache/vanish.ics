@@ -61,34 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261205T130000
-DTEND;TZID=America/New_York:20261205T160000
-DTSTAMP:20260902T111113Z
-CREATED:20260429T112123Z
-LAST-MODIFIED:20260902T111113Z
-UID:10001232-1796475600-1796486400@vanishbeer.com
-SUMMARY:Virginia Hipnecks
-DESCRIPTION:We’re a five-piece band of experienced musicians playing classic rock and roots-oriented music primarily from the late ’60s and ’70s\, along with a few later songs that share the same spirit.
-URL:https://vanishbeer.com/event/virginia-hipnecks/2026-12-05/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/04/vah.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261205T170000
-DTEND;TZID=America/New_York:20261205T200000
-DTSTAMP:20260902T111256Z
-CREATED:20251104T124218Z
-LAST-MODIFIED:20260902T111256Z
-UID:10001233-1796490000-1796500800@vanishbeer.com
-SUMMARY:340 West Band- Christmas Show
-DESCRIPTION:Stephen Hebert is the lead singer and founder of The 340 West band. The band was first formed in 2007 with various musicians and different styles of country music. Stephen worked for years to get the right blend of like-minded musicians together to play the traditional country music that he loves so much.
-URL:https://vanishbeer.com/event/340-west-band/2026-12-05/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2025/11/34west-scaled.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261206T130000
 DTEND;TZID=America/New_York:20261206T160000
 DTSTAMP:20261203T175906Z
@@ -269,6 +241,20 @@ URL:https://vanishbeer.com/event/against-the-grain-2/2027-01-01/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2023/03/337376877_593442576032205_1026438779307422729_n.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270102T130000
+DTEND;TZID=America/New_York:20270102T160000
+DTSTAMP:20261206T122903Z
+CREATED:20240622T143016Z
+LAST-MODIFIED:20261206T122903Z
+UID:10001377-1798894800-1798905600@vanishbeer.com
+SUMMARY:The Big Laird Band
+DESCRIPTION:Since their inception in 2021\, The Big Laird band has been performing high-quality\, hyperkinetic versions of all your favorite classic and modern rock songs. The band’s core consists of vocalist Matt Harris and guitarist Brett Buehler\, who have been playing music together for over a decade.
+URL:https://vanishbeer.com/event/the-big-laird-band/2027-01-02/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2024/06/laird.png
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270103T130000
@@ -479,5 +465,19 @@ URL:https://vanishbeer.com/event/john-wysong-2/2027-02-05/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/12/john.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270206T130000
+DTEND;TZID=America/New_York:20270206T160000
+DTSTAMP:20261101T142122Z
+CREATED:20240622T105209Z
+LAST-MODIFIED:20261101T142122Z
+UID:10001247-1801918800-1801929600@vanishbeer.com
+SUMMARY:Mike Kuster Band
+DESCRIPTION:Raised in Frederick County\, Mike Kuster\, the epitome of a country troubadour\, channels the essence of the American heartland through his music. Wth a voice as smooth as aged bourbon and lyrics that ring with sincerity\, Kuster’s songs weave tales of love\, loss\, and the timeless experiences of everyday life. Influenced by icons like Hank Williams\, Johnny Cash\, and Merle Haggard\, his music seamlessly blends traditional country storytelling with a contemporary flair\, capturing the essence of both past and present.
+URL:https://vanishbeer.com/event/mike-kuster-band/2027-02-06/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2024/06/IMN-Male-Country-Artist-of-2023-sm.png
 END:VEVENT
 END:VCALENDAR
