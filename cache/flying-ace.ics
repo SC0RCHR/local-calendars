@@ -27,37 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:brunch-with-santa-2026-12-06@flyingacefarm.com
-DTSTAMP:20261206T143339Z
-DTSTART:20261206T170000Z
-DTEND:20261206T200000Z
-SUMMARY:Brunch with Santa at Flying Ace Farm
-DESCRIPTION:Sunday seating of the 6th annual all-you-can-eat brunch with Sa
- nta - photo\, cookie decorating and a craft bag for every child. Tickets re
- quired - Adults $49.99 · children 12 and under $24.99 · under 2 free.\n\n
- https://flyingacefarm.com/calendar/brunch-with-santa-2026-12-06/
-LOCATION:Flying Ace Farm\, 40950 Flying Ace Ln\, Lovettsville\, VA 20180
-URL:https://flyingacefarm.com/calendar/brunch-with-santa-2026-12-06/
-CATEGORIES:Holiday Brunch
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:dylan-woelfel-2026-12-06@flyingacefarm.com
-DTSTAMP:20261206T143339Z
-DTSTART:20261206T190000Z
-DTEND:20261206T220000Z
-SUMMARY:Dylan Woelfel - Live Music at Flying Ace Farm
-DESCRIPTION:Virginia singer-songwriter\, playing an afternoon alongside the
-  American Ace lineup. Free to attend\, no ticket needed.\n\nhttps://flyinga
- cefarm.com/calendar/dylan-woelfel-2026-12-06/
-LOCATION:Flying Ace Farm\, 40950 Flying Ace Ln\, Lovettsville\, VA 20180
-URL:https://flyingacefarm.com/calendar/dylan-woelfel-2026-12-06/
-CATEGORIES:Live Music
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:twofer-2026-12-12@flyingacefarm.com
-DTSTAMP:20261206T143339Z
+DTSTAMP:20261207T171924Z
 DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Twofer - Live Music at Flying Ace Farm
@@ -71,7 +42,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:joey-hafner-2026-12-13@flyingacefarm.com
-DTSTAMP:20261206T143339Z
+DTSTAMP:20261207T171924Z
 DTSTART:20261213T190000Z
 DTEND:20261213T220000Z
 SUMMARY:Joey Hafner - Live Music at Flying Ace Farm
@@ -85,7 +56,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:jake-phillips-2026-12-19@flyingacefarm.com
-DTSTAMP:20261206T143339Z
+DTSTAMP:20261207T171924Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:Jake Phillips - Live Music at Flying Ace Farm
@@ -99,7 +70,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:alex-kerns-2026-12-20@flyingacefarm.com
-DTSTAMP:20261206T143339Z
+DTSTAMP:20261207T171924Z
 DTSTART:20261220T190000Z
 DTEND:20261220T220000Z
 SUMMARY:Alex Kerns - Live Music at Flying Ace Farm
@@ -113,7 +84,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:morgan-gonce-2026-12-26@flyingacefarm.com
-DTSTAMP:20261206T143339Z
+DTSTAMP:20261207T171924Z
 DTSTART:20261226T200000Z
 DTEND:20261226T230000Z
 SUMMARY:Morgan Gonce - Live Music at Flying Ace Farm
@@ -128,7 +99,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:britton-james-2026-12-27@flyingacefarm.com
-DTSTAMP:20261206T143339Z
+DTSTAMP:20261207T171924Z
 DTSTART:20261227T190000Z
 DTEND:20261227T220000Z
 SUMMARY:Britton James - Live Music at Flying Ace Farm
@@ -142,7 +113,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:free-trivia-night@flyingacefarm.com
-DTSTAMP:20261206T143339Z
+DTSTAMP:20261207T171924Z
 DTSTART;TZID=America/New_York:20261211T190000
 DTEND;TZID=America/New_York:20261211T190000
 SUMMARY:Free Trivia Night at Flying Ace Farm
