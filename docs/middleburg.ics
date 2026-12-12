@@ -14,7 +14,7 @@ SUMMARY:The Chase Club Is Coming to Middleburg: Now Accepting Applications
  !
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:the-chase-club-is-coming-to-middleburg-now-accepting-applica-2026-09-2
  4@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:Yuri Gorbachev 23rd Annual Exhibition at The Byrne Gallery
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:yuri-gorbachev-23rd-annual-exhibition-at-the-byrne-gallery-2026-11-04@
  middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:Model Railroad Extravaganza
 DTSTART:20261120T093000
 DTEND:20261120T170000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:model-railroad-extravaganza-2026-11-20@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2025/11/Model-Railroad-Extravaganza-Middleburg-Library-December-8-All-Day
@@ -81,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:Complimentary Journal Personalization at Every Little Something
 DTSTART:20261120T120000
 DTEND:20261120T170000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:complimentary-journal-personalization-at-every-little-someth-2026-11-2
  0@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -109,7 +109,7 @@ SUMMARY:Sixth Annual Celebrating the Harvest: A Farm to Table Dinner at Oa
  k Spring Garden Foundation
 DTSTART:20261120T170000
 DTEND:20261120T210000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:sixth-annual-celebrating-the-harvest-a-farm-to-table-dinner--2026-11-2
  0@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:Imagine 2027: A Canvas of Possibilities
 DTSTART:20261122T100000
 DTEND:20261122T120000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:imagine-2027-a-canvas-of-possibilities-2026-11-22@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/DeeAnn-Nov-2026-Event-at-MCC.png
@@ -162,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:Musical Immersion!
 DTSTART:20261122T150000
 DTEND:20261122T163000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:musical-immersion-2026-11-22@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/Parish-House-Music-Immersion.png
@@ -183,7 +183,7 @@ BEGIN:VEVENT
 SUMMARY:Celebrate Thanksgiving in Middleburg!
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261129
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:celebrate-thanksgiving-in-middleburg-2026-11-23@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2024/10/Thanksgiving-Dinner.jpg
@@ -220,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Harvest Dinner
 DTSTART:20261123T160000
 DTEND:20261123T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:thanksgiving-harvest-dinner-2026-11-23@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/Red-Fox-TGiving.png
@@ -239,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Harvest Dinner
 DTSTART:20261124T160000
 DTEND:20261124T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:thanksgiving-harvest-dinner-2026-11-24@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/Red-Fox-TGiving.png
@@ -258,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:Family Board Game Night
 DTSTART:20261124T170000
 DTEND:20261124T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:family-board-game-night-2026-11-24@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2024/06/Board-Games.jpg
@@ -273,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Harvest Dinner
 DTSTART:20261125T160000
 DTEND:20261125T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:thanksgiving-harvest-dinner-2026-11-25@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/Red-Fox-TGiving.png
@@ -292,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:Grayson’s at Goodstone Thanksgiving
 DTSTART:20261126T110000
 DTEND:20261126T180000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:grayson-s-at-goodstone-thanksgiving-2026-11-26@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2025/03/Goodstone-square.png
@@ -315,7 +315,7 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Harvest Dinner
 DTSTART:20261127T160000
 DTEND:20261127T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:thanksgiving-harvest-dinner-2026-11-27@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/Red-Fox-TGiving.png
@@ -334,7 +334,7 @@ BEGIN:VEVENT
 SUMMARY:The Velvet Reindeer: A Magical Holiday Pop-Up at Goodstone
 DTSTART:20261127T160000
 DTEND:20261127T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:the-velvet-reindeer-a-magical-holiday-pop-up-at-goodstone-2026-11-27@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -364,7 +364,7 @@ BEGIN:VEVENT
 SUMMARY:Small Business Saturday
 DTSTART:20261128T090000
 DTEND:20261128T180000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:small-business-saturday-2026-11-28@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/SMALL-BUSINESS-SATURDAY.png
@@ -386,7 +386,7 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Harvest Dinner
 DTSTART:20261128T160000
 DTEND:20261128T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:thanksgiving-harvest-dinner-2026-11-28@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/Red-Fox-TGiving.png
@@ -405,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:The Velvet Reindeer: A Magical Holiday Pop-Up at Goodstone
 DTSTART:20261128T160000
 DTEND:20261128T210000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:the-velvet-reindeer-a-magical-holiday-pop-up-at-goodstone-2026-11-28@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -435,7 +435,7 @@ BEGIN:VEVENT
 SUMMARY:Greenhill Vineyards’ Third Annual Christmas Tree Lighting
 DTSTART:20261128T160000
 DTEND:20261128T180000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:greenhill-vineyards-third-annual-christmas-tree-lighting-2026-11-28@mi
  ddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -456,7 +456,7 @@ BEGIN:VEVENT
 SUMMARY:Middleburg Holiday Carriage Rides
 DTSTART:20261129T100000
 DTEND:20261129T140000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:middleburg-holiday-carriage-rides-2026-11-29@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2024/11/Carriage-Rides-2023.jpg
@@ -477,7 +477,7 @@ BEGIN:VEVENT
 SUMMARY:Sunday Sketch
 DTSTART:20261129T140000
 DTEND:20261129T160000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:sunday-sketch-2026-11-29@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2023/09/Sunday-Sketch-USE-THIS.png
@@ -498,7 +498,7 @@ BEGIN:VEVENT
 SUMMARY:The Velvet Reindeer: A Magical Holiday Pop-Up at Goodstone
 DTSTART:20261129T160000
 DTEND:20261129T180000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:the-velvet-reindeer-a-magical-holiday-pop-up-at-goodstone-2026-11-29@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -528,7 +528,7 @@ BEGIN:VEVENT
 SUMMARY:Kids’ Winter Coat Drive
 DTSTART;TZID="UTC-05:00":20261130T090000
 DTEND;TZID="UTC-05:00":20261214T163000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:kids-winter-coat-drive-2026-11-30@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/2026-coat-drive-online.png
@@ -548,7 +548,7 @@ BEGIN:VEVENT
 SUMMARY:Fourth Annual Holiday Market in the Gallery at Oak Spring
 DTSTART:20261201T140000
 DTEND:20261201T170000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:fourth-annual-holiday-market-in-the-gallery-at-oak-spring-2026-12-01@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -588,7 +588,7 @@ BEGIN:VEVENT
 SUMMARY:Tree Lighting at Salamander Middleburg
 DTSTART:20261202T180000
 DTEND:20261202T193000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:tree-lighting-at-salamander-middleburg-2026-12-02@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2025/11/Salamander-Tree-Instagram-Post.png
@@ -608,7 +608,7 @@ BEGIN:VEVENT
 SUMMARY:Foxcroft Admissions Open House
 DTSTART:20261204T090000
 DTEND:20261204T130000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:foxcroft-admissions-open-house-2026-12-04@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/FXC-Open-House.png
@@ -629,7 +629,7 @@ BEGIN:VEVENT
 SUMMARY:The Velvet Reindeer: A Magical Holiday Pop-Up at Goodstone
 DTSTART:20261204T160000
 DTEND:20261204T210000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:the-velvet-reindeer-a-magical-holiday-pop-up-at-goodstone-2026-12-04@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -659,7 +659,7 @@ BEGIN:VEVENT
 SUMMARY:Gather\, Graze\, Give: A Fundraising Celebration at Oak Spring
 DTSTART:20261204T163000
 DTEND:20261204T193000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:gather-graze-give-a-fundraising-celebration-at-oak-spring-2026-12-04@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -690,7 +690,7 @@ BEGIN:VEVENT
 SUMMARY:Town of Middleburg Tree & Menorah Lighting
 DTSTART:20261204T170000
 DTEND:20261204T190000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:town-of-middleburg-tree-menorah-lighting-2026-12-04@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2024/11/Town-tree2.jpg
@@ -708,7 +708,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas in Middleburg Premier In-Town Parking
 DTSTART:20261205T090000
 DTEND:20261205T180000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:christmas-in-middleburg-premier-in-town-parking-2026-12-05@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/MCC-parade-parking-2026.png
@@ -733,7 +733,7 @@ SUMMARY:Middleburg United Methodist Church Holy Hot Dog and Blessed Bake S
  ale
 DTSTART:20261205T100000
 DTEND:20261205T150000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:middleburg-united-methodist-church-holy-hot-dog-and-blessed--2026-12-0
  5@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -755,7 +755,7 @@ BEGIN:VEVENT
 SUMMARY:Middleburg United Methodist Church Christmas Market
 DTSTART:20261205T100000
 DTEND:20261205T160000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:middleburg-united-methodist-church-christmas-market-2026-12-05@middleb
  urg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -778,7 +778,7 @@ BEGIN:VEVENT
 SUMMARY:Kids’ Zone at Christmas in Middleburg
 DTSTART:20261205T113000
 DTEND:20261205T133000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:kids-zone-at-christmas-in-middleburg-2026-12-05@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/MCC-kids-zone-x-mas-parade-day-2026.png
@@ -801,7 +801,7 @@ BEGIN:VEVENT
 SUMMARY:Foxhound Meet & Greet
 DTSTART:20261205T113000
 DTEND:20261205T130000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:foxhound-meet-greet-2026-12-05@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/MFHA-Parade-gathering.png
@@ -819,7 +819,7 @@ BEGIN:VEVENT
 SUMMARY:Duplicate Book & Print Sale
 DTSTART;TZID="UTC-05:00":20261210T100000
 DTEND;TZID="UTC-05:00":20261223T170000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:duplicate-book-print-sale-2026-12-10@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/NSLM-winter-26-27-dup-book-sale.png
@@ -840,9 +840,9 @@ URL:https://visitmiddleburgva.com/events/duplicate-book-print-sale-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Stuff the Cruiser for Seven Loaves
-DTSTART;TZID="UTC-05:00":20261211T140000
-DTEND;TZID="UTC-05:00":20261211T180000
-DTSTAMP:20261211T221049Z
+DTSTART:20261211T140000
+DTEND:20261211T180000
+DTSTAMP:20261212T205430Z
 UID:stuff-the-cruiser-for-seven-loaves-2026-12-11@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/Dec-2026-Stuff-cruiser.png
@@ -860,9 +860,9 @@ URL:https://visitmiddleburgva.com/events/stuff-the-cruiser-577/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Velvet Reindeer: A Magical Holiday Pop-Up at Goodstone
-DTSTART;TZID="UTC-05:00":20261211T160000
-DTEND;TZID="UTC-05:00":20261211T210000
-DTSTAMP:20261211T221049Z
+DTSTART:20261211T160000
+DTEND:20261211T210000
+DTSTAMP:20261212T205430Z
 UID:the-velvet-reindeer-a-magical-holiday-pop-up-at-goodstone-2026-12-11@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -892,7 +892,7 @@ BEGIN:VEVENT
 SUMMARY:Middleburg Holiday Carriage Rides
 DTSTART;TZID="UTC-05:00":20261212T100000
 DTEND;TZID="UTC-05:00":20261212T140000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:middleburg-holiday-carriage-rides-2026-12-12@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2024/11/Carriage-Rides-2023.jpg
@@ -913,7 +913,7 @@ BEGIN:VEVENT
 SUMMARY:The Paradise Antiques Holiday Sip & Shop
 DTSTART;TZID="UTC-05:00":20261212T103000
 DTEND;TZID="UTC-05:00":20261212T163000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:the-paradise-antiques-holiday-sip-shop-2026-12-12@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/holiday-paradise-ant.png
@@ -934,7 +934,7 @@ BEGIN:VEVENT
 SUMMARY:Jingle in the Burg
 DTSTART;TZID="UTC-05:00":20261212T110000
 DTEND;TZID="UTC-05:00":20261212T150000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:jingle-in-the-burg-2026-12-12@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/11/2026-Jingle-in-the-Burg.png
@@ -960,7 +960,7 @@ BEGIN:VEVENT
 SUMMARY:The Velvet Reindeer: A Magical Holiday Pop-Up at Goodstone
 DTSTART;TZID="UTC-05:00":20261212T160000
 DTEND;TZID="UTC-05:00":20261212T210000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:the-velvet-reindeer-a-magical-holiday-pop-up-at-goodstone-2026-12-12@m
  iddleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
@@ -990,7 +990,7 @@ BEGIN:VEVENT
 SUMMARY:“A Charlie Brown Christmas” by Tagragg Productions
 DTSTART;TZID="UTC-05:00":20261212T190000
 DTEND;TZID="UTC-05:00":20261212T200000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:a-charlie-brown-christmas-by-tagragg-productions-2026-12-12@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2026/10/Charlie-Brown-Xmas-at-Hill.png
@@ -1013,7 +1013,7 @@ BEGIN:VEVENT
 SUMMARY:Middleburg Holiday Carriage Rides
 DTSTART;TZID="UTC-05:00":20261213T100000
 DTEND;TZID="UTC-05:00":20261213T140000
-DTSTAMP:20261211T221049Z
+DTSTAMP:20261212T205430Z
 UID:middleburg-holiday-carriage-rides-2026-12-13@middleburg
 ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
  /2024/11/Carriage-Rides-2023.jpg
@@ -1029,5 +1029,47 @@ DESCRIPTION:Celebrate the holiday season with festive carriage rides throu
 LOCATION:Middleburg\, VA
 TRANSP:TRANSPARENT
 URL:https://visitmiddleburgva.com/events/holiday-carriage-rides-4-538/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:“A Charlie Brown Christmas” by Tagragg Productions
+DTSTART;TZID="UTC-05:00":20261213T140000
+DTEND;TZID="UTC-05:00":20261213T150000
+DTSTAMP:20261212T205430Z
+UID:a-charlie-brown-christmas-by-tagragg-productions-2026-12-13@middleburg
+ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
+ /2026/10/Charlie-Brown-Xmas-at-Hill.png
+DESCRIPTION:Experience the holiday magic of A Charlie Brown Christmas\, pr
+ oduced by Tagragg Productions\, as Charlie Brown\, Snoopy\, Lucy\, Linus\,
+  and the Peanuts gang take the stage in Middleburg!    When Charlie Brown 
+ struggles with the commercialism of the season\, his friends\, a little Ch
+ ristmas tree\, and Vince Guaraldi’s iconic jazz score help him discover 
+ the true meaning of Christmas. Filled with nostalgia\, beloved music\, and
+  heartwarming charm\, this festive performance is a holiday treat for all 
+ ages.    Click here for tickets!\n\nDetails: https://visitmiddleburgva.com
+ /events/a-charlie-brown-christmas-by-tagragg-productions/
+LOCATION:The Hill School\, 130 South Madison Street\, Middleburg\, VA 2011
+ 7
+TRANSP:TRANSPARENT
+URL:https://visitmiddleburgva.com/events/a-charlie-brown-christmas-by-tagr
+ agg-productions/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Children’s Christmas Pageant
+DTSTART;TZID="UTC-05:00":20261213T150000
+DTEND;TZID="UTC-05:00":20261213T160000
+DTSTAMP:20261212T205430Z
+UID:children-s-christmas-pageant-2026-12-13@middleburg
+ATTACH;FMTTYPE=image/jpeg:https://visitmiddleburgva.com/wp-content/uploads
+ /2026/11/UMC-Xmas-Pageant-2026.png
+DESCRIPTION:Celebrate the magic of Christmas with Middleburg United Method
+ ist Church’s Children’s Christmas Pageant! Enjoy a heartwarming aftern
+ oon as the children bring the story of Christmas to life through a festive
+  presentation filled with holiday spirit\, familiar faces\, and plenty of 
+ Christmas joy.\n\nDetails: https://visitmiddleburgva.com/events/childrens-
+ christmas-pageant/
+LOCATION:Middleburg United Methodist Church\, 15 W Washington St\, Middleb
+ urg\, VA 20117
+TRANSP:TRANSPARENT
+URL:https://visitmiddleburgva.com/events/childrens-christmas-pageant/
 END:VEVENT
 END:VCALENDAR
