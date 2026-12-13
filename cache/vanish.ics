@@ -61,34 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261212T130000
-DTEND;TZID=America/New_York:20261212T160000
-DTSTAMP:20260902T111918Z
-CREATED:20260902T111918Z
-LAST-MODIFIED:20260902T111918Z
-UID:10001236-1797080400-1797091200@vanishbeer.com
-SUMMARY:The Vandelays
-DESCRIPTION:Based in the DMV area\, Since October 2010\, The Vandelays have consistently performed live shows that push funk and roll from music of the 60’s —> 00’s —> current hits\, including Latin rock.
-URL:https://vanishbeer.com/event/the-vandelays/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/09/van.jpg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261212T170000
-DTEND;TZID=America/New_York:20261212T200000
-DTSTAMP:20260902T111521Z
-CREATED:20231214T113104Z
-LAST-MODIFIED:20260902T111521Z
-UID:10001235-1797094800-1797105600@vanishbeer.com
-SUMMARY:As U Wish
-DESCRIPTION:Americana Folk Rock Band you don’t want to miss. Combining harmonies of traditional folk and country music with the energy rhythms of rock music.
-URL:https://vanishbeer.com/event/as-u-wish/2026-12-12/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2023/12/IMG_9933.jpeg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T160000
 DTSTAMP:20261120T103816Z
@@ -479,5 +451,33 @@ URL:https://vanishbeer.com/event/new-legacy-blues/2027-02-13/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2022/03/NLB.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270215T130000
+DTEND;TZID=America/New_York:20270215T160000
+DTSTAMP:20261204T122600Z
+CREATED:20230526T143419Z
+LAST-MODIFIED:20261204T122600Z
+UID:10001340-1802696400-1802707200@vanishbeer.com
+SUMMARY:Britton Niesslein
+DESCRIPTION:Based in NOVA\, singing tunes in the area that bring people together.
+URL:https://vanishbeer.com/event/britton-niesslein/2027-02-15/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2023/05/335078302_157018117220680_6369298533247229269_n.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270219T170000
+DTEND;TZID=America/New_York:20270219T200000
+DTSTAMP:20261204T132413Z
+CREATED:20260901T183108Z
+LAST-MODIFIED:20261204T132413Z
+UID:10001345-1803056400-1803067200@vanishbeer.com
+SUMMARY:Tony Wilkins
+DESCRIPTION:Local DMV musician Tony Wilkins of the band Undertone puts his own unique spin on a mixed genre of some of your favorite acoustic covers along with some of his own original songs.
+URL:https://vanishbeer.com/event/tony-wilkins/2027-02-19/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/09/att.KbG9kgHOwRCNGQxU3F6nCANDKJdO6MVgF7l1DzseR4I.jpeg
 END:VEVENT
 END:VCALENDAR
