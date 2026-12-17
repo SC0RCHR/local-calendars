@@ -11,144 +11,34 @@ X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:America/New_York
 BEGIN:VTIMEZONE
 TZID:America/New_York
-COMMENT:This timezone only works from 2025-10-25 to 2030-05-19.
-BEGIN:DAYLIGHT
-DTSTART:20251025T000000
-TZNAME:EDT
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0400
-END:DAYLIGHT
+COMMENT:This timezone only works from 2025-12-16 to 2030-01-11.
 BEGIN:STANDARD
-DTSTART:20251102T020000
-RDATE:20261101T020000,20271107T020000,20281105T020000,20291104T020000
+DTSTART:20251216T000000
 TZNAME:EST
-TZOFFSETFROM:-0400
+TZOFFSETFROM:-0500
 TZOFFSETTO:-0500
 END:STANDARD
 BEGIN:DAYLIGHT
 DTSTART:20260308T030000
-RDATE:20270314T030000,20280312T030000,20290311T030000,20300310T030000
+RDATE:20270314T030000,20280312T030000,20290311T030000
 TZNAME:EDT
 TZOFFSETFROM:-0500
 TZOFFSETTO:-0400
 END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20261101T020000
+RDATE:20271107T020000,20281105T020000,20291104T020000
+TZNAME:EST
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20261026T103000
-DTEND;TZID=America/New_York:20261026T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20261026@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20261116T103000
-DTEND;TZID=America/New_York:20261116T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20261116@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20261130T103000
-DTEND;TZID=America/New_York:20261130T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20261130@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20261207T103000
-DTEND;TZID=America/New_York:20261207T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20261207@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20261214T103000
-DTEND;TZID=America/New_York:20261214T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20261214@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AB EX FFX - Art Exhibition
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261216T161005Z
-UID:ab-ex-ffx-art-exhibition-20261216@fairfax-city
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261217T114836Z
+UID:ab-ex-ffx-art-exhibition-20261217@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/saunders_lori_colornegative_photography
  _11x11_175-copy.jpg?dimension=smallthumbnail&w=150&h=100
@@ -167,10 +57,10 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fall Leaf Collection
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261216T161005Z
-UID:fall-leaf-collection-20261216@fairfax-city
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261217T114836Z
+UID:fall-leaf-collection-20261217@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  sustainability/images/leaf-collection.png?dimension=smallthumbnail&w=150&h
  =100
@@ -190,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:"White Christmas" - City of Fairfax Theatre Company
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T235900
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:white-christmas-city-of-fairfax-theatre-company-20261217@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
@@ -210,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:"White Christmas" - City of Fairfax Theatre Company
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T235900
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:white-christmas-city-of-fairfax-theatre-company-20261218@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
@@ -231,7 +121,7 @@ SUMMARY:ARTScreen Film Series presents “Every Little Step" (A Chorus Lin
  e)
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T210000
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:artscreen-film-series-presents-every-little-step-a-chorus-li-20261218@
  fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -257,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Band "Christmas in Fairfax"
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:city-of-fairfax-band-christmas-in-fairfax-20261219@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/christmas-in-fairfax-cofb-12.19.26.jpg?
@@ -277,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:"White Christmas" - City of Fairfax Theatre Company
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T235900
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:white-christmas-city-of-fairfax-theatre-company-20261219@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
@@ -297,7 +187,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Eve & Christmas Day - Schedule & Services
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:christmas-eve-christmas-day-schedule-services-20261224@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  communications/images/holiday-calendar/holiday-calendar-image.png?dimensio
@@ -315,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:Noon Years Eve at the Museum!
 DTSTART;TZID=America/New_York:20261231T110000
 DTEND;TZID=America/New_York:20261231T120000
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:noon-years-eve-at-the-museum-20261231@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  historic-resources/images/noon-years-eve-flyer-2026.jpg?dimension=smallthu
@@ -336,7 +226,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Day - Schedule & Services
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:new-year-s-day-schedule-services-20270101@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  communications/images/holiday-calendar/holiday-calendar-image.png?dimensio
@@ -351,11 +241,32 @@ URL:https://www.fairfaxva.gov/Events-directory/City-Holidays/New-Years-Day
  -Schedule-Services
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Friday Speaker Series:  Understanding Alzheimer's & Dementia
+DTSTART;TZID=America/New_York:20270108T100000
+DTEND;TZID=America/New_York:20270108T120000
+DTSTAMP:20261217T114836Z
+UID:friday-speaker-series-understanding-alzheimer-s-dementia-20270108@fair
+ fax-city
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/3/
+ human-services/images/fairfax-village-in-the-city-meeting-spotlight.png?di
+ mension=smallthumbnail&w=150&h=100
+CATEGORIES:Senior Events
+DESCRIPTION:10:00am Presentation\n\nRegister by calling\, 703-385-5738 or 
+ emailing\, Village@Fairfaxva.gov\n\nDetails: https://www.fairfaxva.gov/Eve
+ nts-directory/Human-Services/Village-Events/Friday-Morning-Speaker-Series-
+ Understanding-Alzheimers-Dementia
+LOCATION:Stacy C. Sherwood Community Center\, 3740 Blenheim Blvd.\,  22
+ 030
+TRANSP:TRANSPARENT
+URL:https://www.fairfaxva.gov/Events-directory/Human-Services/Village-Even
+ ts/Friday-Morning-Speaker-Series-Understanding-Alzheimers-Dementia
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Old Town Hall Performance Series: U.S. Air Force Band Chamber Ense
  mble
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T213000
-DTSTAMP:20261216T161005Z
+DTSTAMP:20261217T114836Z
 UID:old-town-hall-performance-series-u-s-air-force-band-chamber--20270108@
  fairfax-city
 CATEGORIES:Arts & Culture
@@ -368,225 +279,5 @@ LOCATION:Old Town Hall\, 3999 University Drive\,  22030
 TRANSP:TRANSPARENT
 URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
  al-Arts/Old-Town-Hall-Performance-Series-18
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270111T103000
-DTEND;TZID=America/New_York:20270111T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270111@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270125T103000
-DTEND;TZID=America/New_York:20270125T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270125@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270201T103000
-DTEND;TZID=America/New_York:20270201T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270201@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270222T103000
-DTEND;TZID=America/New_York:20270222T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270222@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270308T103000
-DTEND;TZID=America/New_York:20270308T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270308@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270322T103000
-DTEND;TZID=America/New_York:20270322T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270322@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270405T103000
-DTEND;TZID=America/New_York:20270405T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270405@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270419T103000
-DTEND;TZID=America/New_York:20270419T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270419@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270503T103000
-DTEND;TZID=America/New_York:20270503T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270503@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:City of Fairfax Early Childhood Arts Program
-DTSTART;TZID=America/New_York:20270517T103000
-DTEND;TZID=America/New_York:20270517T111500
-DTSTAMP:20261216T161005Z
-UID:city-of-fairfax-early-childhood-arts-program-20270517@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
- gram_logo_color.jpg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:This program introduces children ages 2 - 5 to the joy of the 
- arts through engaging\, age-appropriate live performances and experiences.
-   Performances take place two Mondays per month.\n\nClass size is limited 
- and pre-registration is required.\n\nDetails: https://www.fairfaxva.gov/Ev
- ents-directory/Parks-and-Recreation/Cultural-Arts/City-of-Fairfax-Early-Ch
- ildhood-Arts-Program
-LOCATION:Stacy C. Sherwood Center\, 3740 Blenheim Blvd.\, Fairfax\, VA 
- 22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
 END:VEVENT
 END:VCALENDAR
