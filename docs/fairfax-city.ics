@@ -11,9 +11,9 @@ X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:America/New_York
 BEGIN:VTIMEZONE
 TZID:America/New_York
-COMMENT:This timezone only works from 2025-12-16 to 2030-01-11.
+COMMENT:This timezone only works from 2025-12-17 to 2030-01-11.
 BEGIN:STANDARD
-DTSTART:20251216T000000
+DTSTART:20251217T000000
 TZNAME:EST
 TZOFFSETFROM:-0500
 TZOFFSETTO:-0500
@@ -35,10 +35,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:AB EX FFX - Art Exhibition
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261217T114836Z
-UID:ab-ex-ffx-art-exhibition-20261217@fairfax-city
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261218T112914Z
+UID:ab-ex-ffx-art-exhibition-20261218@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/saunders_lori_colornegative_photography
  _11x11_175-copy.jpg?dimension=smallthumbnail&w=150&h=100
@@ -57,10 +57,10 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fall Leaf Collection
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261217T114836Z
-UID:fall-leaf-collection-20261217@fairfax-city
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261218T112914Z
+UID:fall-leaf-collection-20261218@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  sustainability/images/leaf-collection.png?dimension=smallthumbnail&w=150&h
  =100
@@ -77,51 +77,11 @@ URL:https://www.fairfaxva.gov/Events-directory/Environment-Sustainability/
  Fall-Leaf-Collection
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:"White Christmas" - City of Fairfax Theatre Company
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T235900
-DTSTAMP:20261217T114836Z
-UID:white-christmas-city-of-fairfax-theatre-company-20261217@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
- assq.jpeg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:The City of Fairfax Theatre Company presents Irving Berlin's "
- White Christmas"!\nShare this holiday classic with the whole family!\n\nDe
- tails: https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cul
- tural-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
-LOCATION:Katherine Johnson Middle School\, 3801 Jermantown Road\,  2203
- 0
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"White Christmas" - City of Fairfax Theatre Company
-DTSTART;TZID=America/New_York:20261218T190000
-DTEND;TZID=America/New_York:20261218T235900
-DTSTAMP:20261217T114836Z
-UID:white-christmas-city-of-fairfax-theatre-company-20261218@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
- assq.jpeg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:The City of Fairfax Theatre Company presents Irving Berlin's "
- White Christmas"!\nShare this holiday classic with the whole family!\n\nDe
- tails: https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cul
- tural-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
-LOCATION:Katherine Johnson Middle School\, 3801 Jermantown Road\,  2203
- 0
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ARTScreen Film Series presents “Every Little Step" (A Chorus Lin
  e)
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T210000
-DTSTAMP:20261217T114836Z
+DTSTAMP:20261218T112914Z
 UID:artscreen-film-series-presents-every-little-step-a-chorus-li-20261218@
  fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -144,10 +104,30 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
  orus-Line
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:"White Christmas" - City of Fairfax Theatre Company
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T235900
+DTSTAMP:20261218T112914Z
+UID:white-christmas-city-of-fairfax-theatre-company-20261218@fairfax-city
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
+ parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
+ assq.jpeg?dimension=smallthumbnail&w=150&h=100
+CATEGORIES:Arts & Culture
+DESCRIPTION:The City of Fairfax Theatre Company presents Irving Berlin's "
+ White Christmas"!\nShare this holiday classic with the whole family!\n\nDe
+ tails: https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cul
+ tural-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
+LOCATION:Katherine Johnson Middle School\, 3801 Jermantown Road\,  2203
+ 0
+TRANSP:TRANSPARENT
+URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
+ al-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:City of Fairfax Band "Christmas in Fairfax"
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261217T114836Z
+DTSTAMP:20261218T112914Z
 UID:city-of-fairfax-band-christmas-in-fairfax-20261219@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/christmas-in-fairfax-cofb-12.19.26.jpg?
@@ -167,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:"White Christmas" - City of Fairfax Theatre Company
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T235900
-DTSTAMP:20261217T114836Z
+DTSTAMP:20261218T112914Z
 UID:white-christmas-city-of-fairfax-theatre-company-20261219@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
@@ -187,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Eve & Christmas Day - Schedule & Services
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261217T114836Z
+DTSTAMP:20261218T112914Z
 UID:christmas-eve-christmas-day-schedule-services-20261224@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  communications/images/holiday-calendar/holiday-calendar-image.png?dimensio
@@ -205,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Noon Years Eve at the Museum!
 DTSTART;TZID=America/New_York:20261231T110000
 DTEND;TZID=America/New_York:20261231T120000
-DTSTAMP:20261217T114836Z
+DTSTAMP:20261218T112914Z
 UID:noon-years-eve-at-the-museum-20261231@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  historic-resources/images/noon-years-eve-flyer-2026.jpg?dimension=smallthu
@@ -226,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Day - Schedule & Services
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261217T114836Z
+DTSTAMP:20261218T112914Z
 UID:new-year-s-day-schedule-services-20270101@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  communications/images/holiday-calendar/holiday-calendar-image.png?dimensio
@@ -244,7 +224,7 @@ BEGIN:VEVENT
 SUMMARY:Friday Speaker Series:  Understanding Alzheimer's & Dementia
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T120000
-DTSTAMP:20261217T114836Z
+DTSTAMP:20261218T112914Z
 UID:friday-speaker-series-understanding-alzheimer-s-dementia-20270108@fair
  fax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/3/
@@ -262,19 +242,20 @@ URL:https://www.fairfaxva.gov/Events-directory/Human-Services/Village-Even
  ts/Friday-Morning-Speaker-Series-Understanding-Alzheimers-Dementia
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Old Town Hall Performance Series: U.S. Air Force Band Chamber Ense
- mble
+SUMMARY:Old Town Hall Performance Series: Air Force Strings
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T213000
-DTSTAMP:20261217T114836Z
-UID:old-town-hall-performance-series-u-s-air-force-band-chamber--20270108@
- fairfax-city
+DTSTAMP:20261218T112914Z
+UID:old-town-hall-performance-series-air-force-strings-20270108@fairfax-ci
+ ty
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
+ parks-amp-rec/images/cultural-arts/u.s.-air-force-strings-trio.png?dimensi
+ on=smallthumbnail&w=150&h=100
 CATEGORIES:Arts & Culture
-DESCRIPTION:Join us as the U.S. Air Force Band Chamber Ensemble plays Moza
- rt's Gran Partita! Presented as part of the Bonita Lestina Old Town Hall P
- erformance Series on January 8\, 2027.\n\nDetails: https://www.fairfaxva.g
- ov/Events-directory/Parks-and-Recreation/Cultural-Arts/Old-Town-Hall-Perfo
- rmance-Series-18
+DESCRIPTION:Join us for a night with Air Force Strings! Presented as part 
+ of the Bonita Lestina Old Town Hall Performance Series on January 8\, 2027
+ .\n\nDetails: https://www.fairfaxva.gov/Events-directory/Parks-and-Recreat
+ ion/Cultural-Arts/Old-Town-Hall-Performance-Series-18
 LOCATION:Old Town Hall\, 3999 University Drive\,  22030
 TRANSP:TRANSPARENT
 URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur

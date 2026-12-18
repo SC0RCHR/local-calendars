@@ -61,19 +61,19 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T210000
-DTSTAMP:20261124T195517Z
-CREATED:20261124T195517Z
-LAST-MODIFIED:20261124T195517Z
-UID:10006984-1797534000-1797541200@historicmanassas.org
-SUMMARY:Christmas Cabaret
-DESCRIPTION:Celebrate the magic of the season with an unforgettable evening of music\, laughter\, and holiday cheer! Join us for a sparkling Christmas Cabaret featuring your favorite holiday classics and hidden gems\, performed by a lineup of talented local singers. \nFrom heartwarming carols to jazzy Christmas tunes\, this lively showcase will fill you with joy and put you in the holiday spirit. Gather your friends and family\, sip on something warm\, and enjoy the gift of live music in a cozy\, festive atmosphere. \nPERFORMANCE DATE & TIME:\nThursday\, December 17th\n7:00 PM - 9:00 PM \nIndividual charcuterie boxes and wine available for purchase! Table Seating is reserved with ticket purchase. \nLet the voices of our community’s brightest performers make this holiday season truly shine. All proceeds benefit Actors Theatre at the ARTfactory.
-URL:https://historicmanassas.org/event/christmas-cabaret-2/
-LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
-CATEGORIES:Arts,Date Night,Food Event,Holiday,Live Music & Entertainment,Theater,Winter Holiday
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/11/Ticket-Graphic.png
-ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
+DTSTART;TZID=America/New_York:20261223T140000
+DTEND;TZID=America/New_York:20261223T160000
+DTSTAMP:20261217T151127Z
+CREATED:20261217T151127Z
+LAST-MODIFIED:20261217T151127Z
+UID:10007039-1798034400-1798041600@historicmanassas.org
+SUMMARY:Lecture: The Entrepreneurial Spirit in Manassas
+DESCRIPTION:Explore the temporary exhibit Open for Business and discover the similarities and differences between modern business planning and the practices and requirements of the early 20th century. This program is in partnership with Prince William County’s Management and Government Information Center (MAGIC) located at Chinn Park Library. MAGIC is a resource for local entrepreneurs and small businesses offering training to assist business owners and entrepreneurs in making strategic business decision
+URL:https://historicmanassas.org/event/lecture-the-entrepreneurial-spirit-in-manassas/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Entrepreneurial-Spirit-Open-for-Business.jpeg
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270105T120000
@@ -220,6 +220,20 @@ GEO:38.732513;-77.473975
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T193000
+DTSTAMP:20261217T150812Z
+CREATED:20261217T150812Z
+LAST-MODIFIED:20261217T150812Z
+UID:10007038-1800381600-1800387000@historicmanassas.org
+SUMMARY:Innovation Café: Taking the Next Step – How Our Minds Shape the Way We Move
+DESCRIPTION:Join us for our second Innovation Café as Dr. Tiphanie Raffegeau explores the fascinating relationship between our brains\, emotions\, and the way we move. \nDiscover how the fear of falling can change the way we walk\, how researchers are using virtual reality to study balance and anxiety\, and what these discoveries could mean for helping people stay active\, \nconfident\, and independent as they age
+URL:https://historicmanassas.org/event/innovation-cafe-taking-the-next-step-how-our-minds-shape-the-way-we-move/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T140000
 DTSTAMP:20261203T154945Z
@@ -246,6 +260,21 @@ LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270202T120000
+DTEND;TZID=America/New_York:20270202T130000
+DTSTAMP:20261217T151436Z
+CREATED:20261217T151436Z
+LAST-MODIFIED:20261217T151436Z
+UID:10007040-1801569600-1801573200@historicmanassas.org
+SUMMARY:The Curator is IN
+DESCRIPTION:We’re opening the vault! Meet the Curator and get a behind-the-scenes peek at the Manassas Museum’s storage area and artifacts.
+URL:https://historicmanassas.org/event/the-curator-is-in-2/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Curator-is-In-1.jpg
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270206T100000
 DTEND;TZID=America/New_York:20270206T140000
 DTSTAMP:20261203T154945Z
@@ -257,6 +286,21 @@ DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2
 URL:https://historicmanassas.org/event/winter-market/2027-02-06/
 LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270206T120000
+DTEND;TZID=America/New_York:20270206T130000
+DTSTAMP:20261217T151604Z
+CREATED:20261217T151604Z
+LAST-MODIFIED:20261217T151604Z
+UID:10007041-1801915200-1801918800@historicmanassas.org
+SUMMARY:Gallery Talk: Determined: The 400 Year Struggle for Black Equality
+DESCRIPTION:Learn more about this temporary exhibit from the Virginia Museum of History and Culture that traces four centuries of Black history in Virginia through stories of extraordinary individuals who struggled for equality and\, in the process\, profoundly shaped the nature of American society and the meaning of our collective ideals.
+URL:https://historicmanassas.org/event/gallery-talk-determined-the-400-year-struggle-for-black-equality/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Determined-Logo.png
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270207T130000
@@ -300,6 +344,21 @@ LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270219T110000
+DTEND;TZID=America/New_York:20270219T120000
+DTSTAMP:20261217T151903Z
+CREATED:20261217T151903Z
+LAST-MODIFIED:20261217T151903Z
+UID:10007042-1803034800-1803038400@historicmanassas.org
+SUMMARY:Toddler Drop In: Museum Fridays
+DESCRIPTION:Join us at the City of Manassas Community Center for Toddler Drop In! Once a month\, Museum staff will stop by to share a favorite storybook\, objects from the Museum’s collection\, or take-and-make crafts related to Manassas history. *Parent Supervision is required!*
+URL:https://historicmanassas.org/event/toddler-drop-in-museum-fridays-2/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Toddler-Drop-Ins-scaled.jpg
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270220T100000
 DTEND;TZID=America/New_York:20270220T140000
 DTSTAMP:20261203T154945Z
@@ -311,6 +370,35 @@ DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2
 URL:https://historicmanassas.org/event/winter-market/2027-02-20/
 LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270220T113000
+DTEND;TZID=America/New_York:20270220T123000
+DTSTAMP:20261217T152742Z
+CREATED:20261217T152742Z
+LAST-MODIFIED:20261217T152742Z
+UID:10007043-1803123000-1803126600@historicmanassas.org
+SUMMARY:Voices of Manassas: A Genealogy Program
+DESCRIPTION:Are you interested in learning more about your genealogy but don’t know where to start? Or have you begun your research and want to learn how to dive deeper? Hear from Rev. Dr. Keith Savage as he speaks about his experience uncovering his family’s history and gain valuable tools for exploring your roots.
+URL:https://historicmanassas.org/event/voices-of-manassas-a-genealogy-program/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270225T170000
+DTEND;TZID=America/New_York:20270225T180000
+DTSTAMP:20261217T153002Z
+CREATED:20261217T152944Z
+LAST-MODIFIED:20261217T153002Z
+UID:10007044-1803574800-1803578400@historicmanassas.org
+SUMMARY:History Happy Hour: Jennie Dean and the Manassas Industrial School
+DESCRIPTION:Join Manassas Museum staff for drinks\, games\, snacks\, conversation\, and tours that showcase Jennie Dean and the Manassas Industrial School. Space is limited\, visit cityofmanassas.recdesk.com to register.
+URL:https://historicmanassas.org/event/history-happy-hour-jennie-dean-and-the-manassas-industrial-school/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/History-Happy-Hour.jpg
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270226T193000
@@ -339,6 +427,20 @@ DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2
 URL:https://historicmanassas.org/event/winter-market/2027-02-27/
 LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270227T130000
+DTEND;TZID=America/New_York:20270227T140000
+DTSTAMP:20261217T153316Z
+CREATED:20261217T153256Z
+LAST-MODIFIED:20261217T153316Z
+UID:10007045-1803733200-1803736800@historicmanassas.org
+SUMMARY:Special Basement to Attic Tour: The Enslaved of Liberia
+DESCRIPTION:Explore Liberia House from basement to attic and learn how the people held in bondage may have lived and worked. Space is limited\, visit cityofmanassas.recdesk.com for more information and to register.
+URL:https://historicmanassas.org/event/special-basement-to-attic-tour-the-enslaved-of-liberia/
+LOCATION:Liberia House @ 8601 Portner Avenue\, Manassas\, VA\, Manassas\, VA\, United States
+ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Liberia-House-1.png
+GEO:38.776806;-77.47671
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270227T193000
@@ -371,119 +473,18 @@ ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10
 ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270306T100000
-DTEND;TZID=America/New_York:20270306T140000
-DTSTAMP:20261203T154945Z
-CREATED:20261203T151547Z
-LAST-MODIFIED:20261203T154945Z
-UID:10007029-1804327200-1804341600@historicmanassas.org
-SUMMARY:Winter Market
-DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
-URL:https://historicmanassas.org/event/winter-market/2027-03-06/
-LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270306T140000
-DTEND;TZID=America/New_York:20270306T160000
-DTSTAMP:20261216T211951Z
-CREATED:20261030T195635Z
-LAST-MODIFIED:20261216T211951Z
-UID:10006969-1804341600-1804348800@historicmanassas.org
-SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
-DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
-URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-06/1/
-LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
-CATEGORIES:Theater
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
-ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270306T193000
-DTEND;TZID=America/New_York:20270306T213000
-DTSTAMP:20261216T211951Z
-CREATED:20261030T195635Z
-LAST-MODIFIED:20261216T211951Z
-UID:10006970-1804361400-1804368600@historicmanassas.org
-SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
-DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
-URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-06/2/
-LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
-CATEGORIES:Theater
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
-ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270307T140000
-DTEND;TZID=America/New_York:20270307T160000
-DTSTAMP:20261216T211951Z
-CREATED:20261030T195635Z
-LAST-MODIFIED:20261216T211951Z
-UID:10006971-1804428000-1804435200@historicmanassas.org
-SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
-DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
-URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-07/
-LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
-CATEGORIES:Theater
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
-ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270312T180000
-DTEND;TZID=America/New_York:20270312T200000
-DTSTAMP:20240227T145619Z
-CREATED:20230127T213050Z
-LAST-MODIFIED:20240227T145619Z
-UID:10002649-1804874400-1804881600@historicmanassas.org
-SUMMARY:Sip & Paint
-DESCRIPTION:Bring your friends\, sip some wine\, and enjoy step-by-step instructions to paint your own masterpiece. The first glass of wine or draft beer is included. If you are under 21 a nonalcoholic cafe drink is included.
-URL:https://historicmanassas.org/event/sip-paint/2027-03-12/
-LOCATION:Grounds Central Station\, 9360 Main Street\, Manassas\, VA\, 20110\, United States
-CATEGORIES:Arts,Date Night,Featured
-ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2023/01/10-1-27-23.jpg
-ORGANIZER;CN="Grounds Central Station":MAILTO:browermt@live.com
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270312T193000
-DTEND;TZID=America/New_York:20270312T213000
-DTSTAMP:20261216T211951Z
-CREATED:20261030T195635Z
-LAST-MODIFIED:20261216T211951Z
-UID:10006972-1804879800-1804887000@historicmanassas.org
-SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
-DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
-URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-12/
-LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
-CATEGORIES:Theater
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
-ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T140000
-DTSTAMP:20261203T154945Z
-CREATED:20261203T151547Z
-LAST-MODIFIED:20261203T154945Z
-UID:10007030-1804932000-1804946400@historicmanassas.org
-SUMMARY:Winter Market
-DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2027 from 10:00 am – 2:00 pm and will be held in the Water Tower lot next to the Historic Train Depot in downtown Manassas at 9116 Prince William Street. \nWinter Farmers Market brings together the best regional farms and creators under one cozy roof. Shop pasture-raised meats\, baked goods\, preserves\, crafts\, and more. This year\, we are offering a 2027 Winter Market Loyalty Card! Come to the market\, get your loyalty card stamped\, and after 8 visits get $10.00 in cash as a reward for braving the cold to support our local vendors! Stay connected to the local food economy while discovering unique cold-season flavors and gifts.
-URL:https://historicmanassas.org/event/winter-market/2027-03-13/
-LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270313T193000
-DTEND;TZID=America/New_York:20270313T213000
-DTSTAMP:20261216T211951Z
-CREATED:20261030T195635Z
-LAST-MODIFIED:20261216T211951Z
-UID:10006973-1804966200-1804973400@historicmanassas.org
-SUMMARY:Steel Magnolias Presented by Actors Theatre at The ARTfactory
-DESCRIPTION:In the small-town world of Truvy’s beauty salon\, six unforgettable women gather to share laughter\, secrets\, heartache\, and the everyday moments that bind them together. Robert Harling’s beloved Steel Magnolias is a tender and often hilarious celebration of friendship\, family\, and the strength found in community. \nAs the women navigate love\, marriage\, motherhood\, loss\, and life’s unexpected challenges\, their bonds deepen and their resilience shines through. With its sharp wit and heartfelt storytelling\, Steel Magnolias reminds us that even the strongest people need one another—and that laughter can sometimes carry us through the hardest moments. \nFunny\, poignant\, and deeply human\, Steel Magnolias is a timeless story of women who prove that strength and tenderness can exist side by side. \nAdd to the experience by purchasing access to a pre-show “Blush and Bashful” event. Enjoy a cocktail (or mocktail)\, cake\, a photo booth with souvenir photo\, and seat selection reservation (all other seating is general admission). \nSteel Magnolias is presented by arrangement with Concord theatricals on behalf of Dramatists Play Services. \nAudience Advisory: Steel Magnolias contains mature themes\, including discussions of illness\, pregnancy\, death\, grief\, and loss. Some scenes may be emotionally intense. Audience discretion is advised.
-URL:https://historicmanassas.org/event/steel-magnolias-presented-by-actors-theatre-at-the-artfactory/2027-03-13/
-LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street\, Manassas\, VA\, 20110\, United States
-CATEGORIES:Theater
-ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
-ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
+DTSTART;TZID=America/New_York:20270302T120000
+DTEND;TZID=America/New_York:20270302T130000
+DTSTAMP:20261217T154056Z
+CREATED:20261217T154056Z
+LAST-MODIFIED:20261217T154056Z
+UID:10007046-1803988800-1803992400@historicmanassas.org
+SUMMARY:The Curator is IN
+DESCRIPTION:We’re opening the vault! Meet the Curator and get a behind-the-scenes peek at the Manassas Museum’s storage area and artifacts.
+URL:https://historicmanassas.org/event/the-curator-is-in-3/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Curator-is-In-1.jpg
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 END:VCALENDAR
