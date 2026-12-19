@@ -61,21 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261223T140000
-DTEND;TZID=America/New_York:20261223T160000
-DTSTAMP:20261217T151127Z
-CREATED:20261217T151127Z
-LAST-MODIFIED:20261217T151127Z
-UID:10007039-1798034400-1798041600@historicmanassas.org
-SUMMARY:Lecture: The Entrepreneurial Spirit in Manassas
-DESCRIPTION:Explore the temporary exhibit Open for Business and discover the similarities and differences between modern business planning and the practices and requirements of the early 20th century. This program is in partnership with Prince William County’s Management and Government Information Center (MAGIC) located at Chinn Park Library. MAGIC is a resource for local entrepreneurs and small businesses offering training to assist business owners and entrepreneurs in making strategic business decision
-URL:https://historicmanassas.org/event/lecture-the-entrepreneurial-spirit-in-manassas/
-LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
-ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Entrepreneurial-Spirit-Open-for-Business.jpeg
-GEO:38.732513;-77.473975
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T124500
 DTSTAMP:20261216T212927Z
@@ -245,6 +230,21 @@ DESCRIPTION:This year’s Winter Market will run from January 16 to March 20\, 2
 URL:https://historicmanassas.org/event/winter-market/2027-01-23/
 LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA\, 20111\, United States
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20261223T140000
+DTEND;TZID=America/New_York:20261223T160000
+DTSTAMP:20261217T151127Z
+CREATED:20261217T151127Z
+LAST-MODIFIED:20261217T151127Z
+UID:10007039-1798034400-1798041600@historicmanassas.org
+SUMMARY:Lecture: The Entrepreneurial Spirit in Manassas
+DESCRIPTION:Explore the temporary exhibit Open for Business and discover the similarities and differences between modern business planning and the practices and requirements of the early 20th century. This program is in partnership with Prince William County’s Management and Government Information Center (MAGIC) located at Chinn Park Library. MAGIC is a resource for local entrepreneurs and small businesses offering training to assist business owners and entrepreneurs in making strategic business decision
+URL:https://historicmanassas.org/event/lecture-the-entrepreneurial-spirit-in-manassas/
+LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Entrepreneurial-Spirit-Open-for-Business.jpeg
+GEO:38.732513;-77.473975
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270130T100000
