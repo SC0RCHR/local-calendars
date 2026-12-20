@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261026T103000
 DTEND;TZID=America/New_York:20261026T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20261026@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -59,7 +59,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261116T103000
 DTEND;TZID=America/New_York:20261116T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20261116@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -81,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261130T103000
 DTEND;TZID=America/New_York:20261130T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20261130@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261207T103000
 DTEND;TZID=America/New_York:20261207T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20261207@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261214T103000
 DTEND;TZID=America/New_York:20261214T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20261214@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -145,10 +145,10 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fall Leaf Collection
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T105424Z
-UID:fall-leaf-collection-20261219@fairfax-city
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261220T105746Z
+UID:fall-leaf-collection-20261220@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  sustainability/images/leaf-collection.png?dimension=smallthumbnail&w=150&h
  =100
@@ -165,50 +165,10 @@ URL:https://www.fairfaxva.gov/Events-directory/Environment-Sustainability/
  Fall-Leaf-Collection
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:City of Fairfax Band "Christmas in Fairfax"
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T105424Z
-UID:city-of-fairfax-band-christmas-in-fairfax-20261219@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/christmas-in-fairfax-cofb-12.19.26.jpg?
- dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:The band and the Fairfax Choral Society celebrate the season! 
- A family tradition\, join them for this free concert!  (Reservations requi
- red!)\n\nDetails: https://www.fairfaxva.gov/Events-directory/Parks-and-Rec
- reation/Cultural-Arts/Single-Events/City-of-Fairfax-Band-Christmas-in-Fair
- fax
-LOCATION:Fairfax High School\, 3501 Lion Run\,  22030
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/Single-Events/City-of-Fairfax-Band-Christmas-in-Fairfax
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"White Christmas" - City of Fairfax Theatre Company
-DTSTART;TZID=America/New_York:20261219T140000
-DTEND;TZID=America/New_York:20261219T235900
-DTSTAMP:20261219T105424Z
-UID:white-christmas-city-of-fairfax-theatre-company-20261219@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- parks-amp-rec/images/cultural-arts/cultural-arts/graphic-cftc-whitechristm
- assq.jpeg?dimension=smallthumbnail&w=150&h=100
-CATEGORIES:Arts & Culture
-DESCRIPTION:The City of Fairfax Theatre Company presents Irving Berlin's "
- White Christmas"!\nShare this holiday classic with the whole family!\n\nDe
- tails: https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cul
- tural-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
-LOCATION:Katherine Johnson Middle School\, 3801 Jermantown Road\,  2203
- 0
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
- al-Arts/Single-Events/White-Christmas-City-of-Fairfax-Theatre-Company
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Christmas Eve & Christmas Day - Schedule & Services
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:christmas-eve-christmas-day-schedule-services-20261224@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  communications/images/holiday-calendar/holiday-calendar-image.png?dimensio
@@ -226,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:Noon Years Eve at Blenheim!
 DTSTART;TZID=America/New_York:20261231T110000
 DTEND;TZID=America/New_York:20261231T120000
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:noon-years-eve-at-blenheim-20261231@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  historic-resources/images/noon-years-eve-flyer-2026-4.jpg?dimension=smallt
@@ -249,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Day - Schedule & Services
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:new-year-s-day-schedule-services-20270101@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  communications/images/holiday-calendar/holiday-calendar-image.png?dimensio
@@ -267,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Friday Speaker Series:  Understanding Alzheimer's & Dementia
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T120000
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:friday-speaker-series-understanding-alzheimer-s-dementia-20270108@fair
  fax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/3/
@@ -288,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:Old Town Hall Performance Series: Air Force Strings
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T213000
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:old-town-hall-performance-series-air-force-strings-20270108@fairfax-ci
  ty
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -308,7 +268,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270111T103000
 DTEND;TZID=America/New_York:20270111T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270111@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -330,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:VOID - Art Exhibition
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:void-art-exhibition-20270118@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/void.jpg?dimension=smallthumbnail&w=150&h=100
@@ -347,10 +307,32 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
  al-Arts/Single-Events/VOID-Art-Exhibition
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Old Town Hall Performance Series: Woodwind Quintet\, The US Army B
+ and
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T213000
+DTSTAMP:20261220T105746Z
+UID:old-town-hall-performance-series-woodwind-quintet-the-us-arm-20270122@
+ fairfax-city
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
+ parks-amp-rec/images/cultural-arts/old-town-hall-performance-series/2026
+ –2027-othps-city-web/woodwind-quintet-1-22.png?dimension=smallthumbnail&
+ w=150&h=100
+CATEGORIES:Arts & Culture
+DESCRIPTION:Join us for a performance of The U.S. Army Band Woodwind Quint
+ et -- one of the Army’s premier chamber ensembles!\n\nDetails: https://w
+ ww.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultural-Arts/Old-T
+ own-Hall-Performance-Series-122
+LOCATION:Old Town Hall\, 3999 University Drive\,  22030
+TRANSP:TRANSPARENT
+URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
+ al-Arts/Old-Town-Hall-Performance-Series-122
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270125T103000
 DTEND;TZID=America/New_York:20270125T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270125@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -372,7 +354,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270201T103000
 DTEND;TZID=America/New_York:20270201T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270201@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -391,10 +373,73 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
  al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:35th Annual Chocolate Lovers Festival (Feb. 5-7\, 2027)
+DTSTART;TZID=America/New_York:20270205T180000
+DTEND;TZID=America/New_York:20270205T200000
+DTSTAMP:20261220T105746Z
+UID:35th-annual-chocolate-lovers-festival-feb-5-7-2027-20270205@fairfax-ci
+ ty
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
+ parks-amp-rec/images/chocolate-lovers-festival-logo.png?dimension=smallthu
+ mbnail&w=150&h=100
+CATEGORIES:Community & Special Events
+DESCRIPTION:The Chocolate Lovers Festival is making its delicious return t
+ o Fairfax City! All your favorite chocolate-themed events and vendors are 
+ back\, with plenty of sweet treats in store!\n\nDetails: https://www.fairf
+ axva.gov/Events-directory/Parks-and-Recreation/Special-Events/Chocolate-Lo
+ vers-Festival
+LOCATION:Downtown Fairfax\, 10415 North St.\,\,  22030
+TRANSP:TRANSPARENT
+URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Specia
+ l-Events/Chocolate-Lovers-Festival
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:35th Annual Chocolate Lovers Festival (Feb. 5-7\, 2027)
+DTSTART;TZID=America/New_York:20270206T100000
+DTEND;TZID=America/New_York:20270206T170000
+DTSTAMP:20261220T105746Z
+UID:35th-annual-chocolate-lovers-festival-feb-5-7-2027-20270206@fairfax-ci
+ ty
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
+ parks-amp-rec/images/chocolate-lovers-festival-logo.png?dimension=smallthu
+ mbnail&w=150&h=100
+CATEGORIES:Community & Special Events
+DESCRIPTION:The Chocolate Lovers Festival is making its delicious return t
+ o Fairfax City! All your favorite chocolate-themed events and vendors are 
+ back\, with plenty of sweet treats in store!\n\nDetails: https://www.fairf
+ axva.gov/Events-directory/Parks-and-Recreation/Special-Events/Chocolate-Lo
+ vers-Festival
+LOCATION:Downtown Fairfax\, 10415 North St.\,\,  22030
+TRANSP:TRANSPARENT
+URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Specia
+ l-Events/Chocolate-Lovers-Festival
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:35th Annual Chocolate Lovers Festival (Feb. 5-7\, 2027)
+DTSTART;TZID=America/New_York:20270207T120000
+DTEND;TZID=America/New_York:20270207T160000
+DTSTAMP:20261220T105746Z
+UID:35th-annual-chocolate-lovers-festival-feb-5-7-2027-20270207@fairfax-ci
+ ty
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
+ parks-amp-rec/images/chocolate-lovers-festival-logo.png?dimension=smallthu
+ mbnail&w=150&h=100
+CATEGORIES:Community & Special Events
+DESCRIPTION:The Chocolate Lovers Festival is making its delicious return t
+ o Fairfax City! All your favorite chocolate-themed events and vendors are 
+ back\, with plenty of sweet treats in store!\n\nDetails: https://www.fairf
+ axva.gov/Events-directory/Parks-and-Recreation/Special-Events/Chocolate-Lo
+ vers-Festival
+LOCATION:Downtown Fairfax\, 10415 North St.\,\,  22030
+TRANSP:TRANSPARENT
+URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Specia
+ l-Events/Chocolate-Lovers-Festival
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270222T103000
 DTEND;TZID=America/New_York:20270222T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270222@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -416,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270308T103000
 DTEND;TZID=America/New_York:20270308T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270308@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -438,7 +483,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270322T103000
 DTEND;TZID=America/New_York:20270322T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270322@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -460,7 +505,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270405T103000
 DTEND;TZID=America/New_York:20270405T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270405@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -482,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270419T103000
 DTEND;TZID=America/New_York:20270419T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270419@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -504,7 +549,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270503T103000
 DTEND;TZID=America/New_York:20270503T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270503@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -526,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270517T103000
 DTEND;TZID=America/New_York:20270517T111500
-DTSTAMP:20261219T105424Z
+DTSTAMP:20261220T105746Z
 UID:city-of-fairfax-early-childhood-arts-program-20270517@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
