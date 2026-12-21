@@ -61,20 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261220T130000
-DTEND;TZID=America/New_York:20261220T160000
-DTSTAMP:20260901T185202Z
-CREATED:20260901T185202Z
-LAST-MODIFIED:20260901T185202Z
-UID:10001226-1797771600-1797782400@vanishbeer.com
-SUMMARY:R&R
-DESCRIPTION:Described as an acoustic jukebox\, R&R are a saxophone and guitar duo who perform unique covers of songs from the 70’s to today. REQUESTS ARE ENCOURAGED! Bring your friends\, drink something delicious\, and tell us your favorite tunes\, because you deserve some R&R!
-URL:https://vanishbeer.com/event/rr/2026-12-20/
-LOCATION:VA
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2026/09/Lake-Photo-2.png
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261226T130000
 DTEND;TZID=America/New_York:20261226T160000
 DTSTAMP:20261205T121526Z
@@ -479,5 +465,19 @@ URL:https://vanishbeer.com/event/fork-in-the-road-2-2/2027-02-27/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/png:https://vanishbeer.com/wp-content/uploads/2024/10/image0-2.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270228T130000
+DTEND;TZID=America/New_York:20270228T160000
+DTSTAMP:20261205T121752Z
+CREATED:20220115T115433Z
+LAST-MODIFIED:20261205T121752Z
+UID:10001359-1803819600-1803830400@vanishbeer.com
+SUMMARY:Summer & Eric Acoustic Duo
+DESCRIPTION:We are an acoustic duo from Northern Virginia. We play an array of music from all genres that spans the past 4 decades. There is always something for everyone! We love the challenge of taking a song\, making it acoustic that is rich with percussion\, rhythm and harmonies.
+URL:https://vanishbeer.com/event/summer-eric-acoustic-duo/2027-02-28/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2022/01/image_50425089-scaled.jpg
 END:VEVENT
 END:VCALENDAR

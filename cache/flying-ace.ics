@@ -27,22 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:alex-kerns-2026-12-20@flyingacefarm.com
-DTSTAMP:20261220T105732Z
-DTSTART:20261220T190000Z
-DTEND:20261220T220000Z
-SUMMARY:Alex Kerns - Live Music at Flying Ace Farm
-DESCRIPTION:A second Sunday afternoon of genre-bending covers and originals
-  to close the year. Free to attend\, no ticket needed.\n\nhttps://flyingace
- farm.com/calendar/alex-kerns-2026-12-20/
-LOCATION:Flying Ace Farm\, 40950 Flying Ace Ln\, Lovettsville\, VA 20180
-URL:https://flyingacefarm.com/calendar/alex-kerns-2026-12-20/
-CATEGORIES:Live Music
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:morgan-gonce-2026-12-26@flyingacefarm.com
-DTSTAMP:20261220T105732Z
+DTSTAMP:20261221T131952Z
 DTSTART:20261226T200000Z
 DTEND:20261226T230000Z
 SUMMARY:Morgan Gonce - Live Music at Flying Ace Farm
@@ -57,7 +43,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:britton-james-2026-12-27@flyingacefarm.com
-DTSTAMP:20261220T105732Z
+DTSTAMP:20261221T131952Z
 DTSTART:20261227T190000Z
 DTEND:20261227T220000Z
 SUMMARY:Britton James - Live Music at Flying Ace Farm
@@ -71,7 +57,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:free-trivia-night@flyingacefarm.com
-DTSTAMP:20261220T105732Z
+DTSTAMP:20261221T131952Z
 DTSTART;TZID=America/New_York:20261225T190000
 DTEND;TZID=America/New_York:20261225T190000
 SUMMARY:Free Trivia Night at Flying Ace Farm
