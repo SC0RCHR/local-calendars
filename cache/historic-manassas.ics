@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Historic Manassas, Inc - ECPv6.18.6//NONSGML v1.0//EN
+PRODID:-//Historic Manassas, Inc - ECPv6.18.7.1//NONSGML v1.0//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Historic Manassas, Inc
@@ -11,18 +11,6 @@ X-Robots-Tag:noindex
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
 TZID:America/New_York
-BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
-DTSTART:20250309T070000
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
-DTSTART:20251102T060000
-END:STANDARD
 BEGIN:DAYLIGHT
 TZOFFSETFROM:-0500
 TZOFFSETTO:-0400
@@ -207,14 +195,15 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270119T180000
 DTEND;TZID=America/New_York:20270119T193000
-DTSTAMP:20261217T150812Z
+DTSTAMP:20261218T213901Z
 CREATED:20261217T150812Z
-LAST-MODIFIED:20261217T150812Z
+LAST-MODIFIED:20261218T213901Z
 UID:10007038-1800381600-1800387000@historicmanassas.org
 SUMMARY:Innovation Café: Taking the Next Step – How Our Minds Shape the Way We Move
 DESCRIPTION:Join us for our second Innovation Café as Dr. Tiphanie Raffegeau explores the fascinating relationship between our brains\, emotions\, and the way we move. \nDiscover how the fear of falling can change the way we walk\, how researchers are using virtual reality to study balance and anxiety\, and what these discoveries could mean for helping people stay active\, \nconfident\, and independent as they age
 URL:https://historicmanassas.org/event/innovation-cafe-taking-the-next-step-how-our-minds-shape-the-way-we-move/
 LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Nexus-Innovation-Cafe.jpg
 GEO:38.732513;-77.473975
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
@@ -232,12 +221,12 @@ LOCATION:9116 Prince William Street\, 9116 Prince William Street\, Manassas\, VA
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/12/Winter_Market_2027.png
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261223T140000
-DTEND;TZID=America/New_York:20261223T160000
-DTSTAMP:20261217T151127Z
+DTSTART;TZID=America/New_York:20270123T140000
+DTEND;TZID=America/New_York:20270123T160000
+DTSTAMP:20261218T213810Z
 CREATED:20261217T151127Z
-LAST-MODIFIED:20261217T151127Z
-UID:10007039-1798034400-1798041600@historicmanassas.org
+LAST-MODIFIED:20261218T213810Z
+UID:10007039-1800712800-1800720000@historicmanassas.org
 SUMMARY:Lecture: The Entrepreneurial Spirit in Manassas
 DESCRIPTION:Explore the temporary exhibit Open for Business and discover the similarities and differences between modern business planning and the practices and requirements of the early 20th century. This program is in partnership with Prince William County’s Management and Government Information Center (MAGIC) located at Chinn Park Library. MAGIC is a resource for local entrepreneurs and small businesses offering training to assist business owners and entrepreneurs in making strategic business decision
 URL:https://historicmanassas.org/event/lecture-the-entrepreneurial-spirit-in-manassas/
