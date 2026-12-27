@@ -27,23 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:morgan-gonce-2026-12-26@flyingacefarm.com
-DTSTAMP:20261225T122559Z
-DTSTART:20261226T200000Z
-DTEND:20261226T230000Z
-SUMMARY:Morgan Gonce - Live Music at Flying Ace Farm
-DESCRIPTION:A 19-year-old award-winning guitarist\, producer and songwriter
-  from Baltimore\, moving between R&B\, folk\, pop and indie. Free to attend
- \, no ticket needed.\n\nhttps://flyingacefarm.com/calendar/morgan-gonce-202
- 6-12-26/
-LOCATION:Flying Ace Farm\, 40950 Flying Ace Ln\, Lovettsville\, VA 20180
-URL:https://flyingacefarm.com/calendar/morgan-gonce-2026-12-26/
-CATEGORIES:Live Music
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:britton-james-2026-12-27@flyingacefarm.com
-DTSTAMP:20261225T122559Z
+DTSTAMP:20261227T115544Z
 DTSTART:20261227T190000Z
 DTEND:20261227T220000Z
 SUMMARY:Britton James - Live Music at Flying Ace Farm
@@ -57,9 +42,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:free-trivia-night@flyingacefarm.com
-DTSTAMP:20261225T122559Z
-DTSTART;TZID=America/New_York:20261225T190000
-DTEND;TZID=America/New_York:20261225T190000
+DTSTAMP:20261227T115544Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T190000
 SUMMARY:Free Trivia Night at Flying Ace Farm
 DESCRIPTION:Free trivia every Friday at 7pm\, hosted by Pourhouse Trivia. F
  ree to attend\, no ticket needed.\n\nhttps://flyingacefarm.com/calendar/fre
