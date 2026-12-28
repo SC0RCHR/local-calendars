@@ -61,20 +61,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20261227T130000
-DTEND;TZID=America/New_York:20261227T160000
-DTSTAMP:20261203T165334Z
-CREATED:20260329T155729Z
-LAST-MODIFIED:20261203T165334Z
-UID:10001314-1798376400-1798387200@vanishbeer.com
-SUMMARY:John Benjamin
-DESCRIPTION:John Benjamin is a touring acoustic artist and songwriter with a rich\, soulful sound that blends heartfelt vocals with expressive\, roots-driven guitar work. His music creates an intimate\, authentic vibe that connects deeply with every room he plays. He has a very large repertoire of great country\, rock & pop covers\, along with his new album “Tenfold” he just recorded with top tier Nashville studio musicians.
-URL:https://vanishbeer.com/event/john-benjamin/2026-12-27/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/03/20AC3A8D-FFD7-4603-98F2-A46B0D838272.jpeg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T220000
 DTSTAMP:20260902T113232Z
@@ -479,5 +465,19 @@ URL:https://vanishbeer.com/event/chris-ellis/2027-03-05/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/11/IMG_3473-scaled.jpeg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270306T130000
+DTEND;TZID=America/New_York:20270306T160000
+DTSTAMP:20261203T172109Z
+CREATED:20230417T234651Z
+LAST-MODIFIED:20261203T172109Z
+UID:10001315-1804338000-1804348800@vanishbeer.com
+SUMMARY:Weekend @ Bernie's
+DESCRIPTION:Weekend@Bernie‘s is a rock/pop cover band located in Northern Virginia. Setlist includes popular rock/pop cover songs throughout the decades with a huge focus on 80’s anthems!
+URL:https://vanishbeer.com/event/weekend-bernies/2027-03-06/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2023/04/W@BsBandPhoto.jpg
 END:VEVENT
 END:VCALENDAR
