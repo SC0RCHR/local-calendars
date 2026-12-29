@@ -292,6 +292,19 @@ GEO:38.732513;-77.473975
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270206T180000
+DTEND;TZID=America/New_York:20270206T210000
+DTSTAMP:20261228T194513Z
+CREATED:20261228T194433Z
+LAST-MODIFIED:20261228T194513Z
+UID:10007050-1801936800-1801947600@historicmanassas.org
+SUMMARY:SOUPer Bowl
+DESCRIPTION:Join us for the 13th Annual Souper Bowl on Friday\, February 6\, 2026 from 6:00-9:00pm! For just $22 (+$1 processing fee)\, enjoy delicious soup tastings at participating shops and restaurants in Historic Downtown Manassas. Your fee also includes a commemorative soup cup! \nYour ticket is your ballot—taste\, vote\, and help crown this year’s soup champion! Tickets can be picked up at the Manassas Visitor Center inside the Train Station starting Monday\, February 1\, 2027. You are able to pick up a friend or family member's ticket if you have proof of confirmation. Ticket sales will be live on Wednesday\, January 6th on our website.
+URL:https://historicmanassas.org/event/54554/
+ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/SB3-1.jpg
+ORGANIZER;CN="Historic Manassas%2C Inc.":MAILTO:info@historicmanassasinc.org
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270207T130000
 DTEND;TZID=America/New_York:20270207T150000
 DTSTAMP:20261007T165646Z
@@ -460,20 +473,5 @@ LOCATION:ARTfactory (9419 Battle St.\, Manassas\, VA 20110)\, 9419 Battle Street
 CATEGORIES:Theater
 ATTACH;FMTTYPE=image/png:https://historicmanassas.org/wp-content/uploads/2026/10/Ticket-Graphic.png
 ORGANIZER;CN="ARTfactory":MAILTO:jexum@VirginiaARTfactory.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270302T120000
-DTEND;TZID=America/New_York:20270302T130000
-DTSTAMP:20261217T154056Z
-CREATED:20261217T154056Z
-LAST-MODIFIED:20261217T154056Z
-UID:10007046-1803988800-1803992400@historicmanassas.org
-SUMMARY:The Curator is IN
-DESCRIPTION:We’re opening the vault! Meet the Curator and get a behind-the-scenes peek at the Manassas Museum’s storage area and artifacts.
-URL:https://historicmanassas.org/event/the-curator-is-in-3/
-LOCATION:Manassas Museum @ 9101 Prince William St\, Manassas\, VA 20110\, USA\, 9101 Prince William St\, Manassas\, VA\, 20110\, United States
-ATTACH;FMTTYPE=image/jpeg:https://historicmanassas.org/wp-content/uploads/2026/12/Curator-is-In-1.jpg
-GEO:38.732513;-77.473975
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Manassas Museum @ 9101 Prince William St Manassas VA 20110 USA 9101 Prince William St Manassas VA 20110 United States;X-APPLE-RADIUS=500;X-TITLE=9101 Prince William St:geo:-77.473975,38.732513
 END:VEVENT
 END:VCALENDAR
