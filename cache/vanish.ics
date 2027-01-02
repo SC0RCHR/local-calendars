@@ -49,20 +49,6 @@ DTSTART:20281105T060000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/New_York:20270101T130000
-DTEND;TZID=America/New_York:20270101T160000
-DTSTAMP:20261122T124630Z
-CREATED:20251104T122503Z
-LAST-MODIFIED:20261122T124630Z
-UID:10001303-1798808400-1798819200@vanishbeer.com
-SUMMARY:Against the Grain
-DESCRIPTION:Against the Grain is an acoustical duo playing energetic 50’s-modern covers and original music.
-URL:https://vanishbeer.com/event/against-the-grain-2/2027-01-01/
-LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
-CATEGORIES:Music
-ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2023/03/337376877_593442576032205_1026438779307422729_n.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/New_York:20270102T130000
 DTEND;TZID=America/New_York:20270102T160000
 DTSTAMP:20261206T122903Z
@@ -467,5 +453,19 @@ URL:https://vanishbeer.com/event/2-of-the-four-2/2027-03-07/
 LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
 CATEGORIES:Music
 ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2022/01/2.4.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20270312T170000
+DTEND;TZID=America/New_York:20270312T200000
+DTSTAMP:20261205T134504Z
+CREATED:20261205T134504Z
+LAST-MODIFIED:20261205T134504Z
+UID:10001376-1804870800-1804881600@vanishbeer.com
+SUMMARY:John Wysong
+DESCRIPTION:Although rooted in the blues\, John Wysong’s innovative music thoroughly and gracefully glides throughout the annals of popular music\, touching on folk\, Avant Garde\, pop\, hard rock\, and country.
+URL:https://vanishbeer.com/event/john-wysong-2/2027-03-12/
+LOCATION:Vanish\, 42245 Black Hops Lane\, Leesburg\, VA\, 20176\, United States
+CATEGORIES:Music
+ATTACH;FMTTYPE=image/jpeg:https://vanishbeer.com/wp-content/uploads/2026/12/john.jpg
 END:VEVENT
 END:VCALENDAR

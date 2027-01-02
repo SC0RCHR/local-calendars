@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261116T103000
 DTEND;TZID=America/New_York:20261116T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20261116@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -59,7 +59,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261130T103000
 DTEND;TZID=America/New_York:20261130T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20261130@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -81,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261207T103000
 DTEND;TZID=America/New_York:20261207T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20261207@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20261214T103000
 DTEND;TZID=America/New_York:20261214T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20261214@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -122,28 +122,10 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
  al-Arts/City-of-Fairfax-Early-Childhood-Arts-Program
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New Year's Day - Schedule & Services
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-DTSTAMP:20270101T135000Z
-UID:new-year-s-day-schedule-services-20270101@fairfax-city
-ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
- communications/images/holiday-calendar/holiday-calendar-image.png?dimensio
- n=smallthumbnail&w=150&h=100
-CATEGORIES:City Holiday
-DESCRIPTION:Get details on city holiday closures\, CUE bus schedules\, and
-  trash & recycling services.\n\nDetails: https://www.fairfaxva.gov/Events-
- directory/City-Holidays/New-Years-Day-Schedule-Services
-LOCATION:City of Fairfax\, VA
-TRANSP:TRANSPARENT
-URL:https://www.fairfaxva.gov/Events-directory/City-Holidays/New-Years-Day
- -Schedule-Services
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Friday Speaker Series:  Understanding Alzheimer's & Dementia
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T120000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:friday-speaker-series-understanding-alzheimer-s-dementia-20270108@fair
  fax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/3/
@@ -163,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Old Town Hall Performance Series: Air Force Strings
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T213000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:old-town-hall-performance-series-air-force-strings-20270108@fairfax-ci
  ty
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -183,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270111T103000
 DTEND;TZID=America/New_York:20270111T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270111@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -205,7 +187,7 @@ BEGIN:VEVENT
 SUMMARY:VOID - Art Exhibition
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:void-art-exhibition-20270118@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/void.jpg?dimension=smallthumbnail&w=150&h=100
@@ -226,7 +208,7 @@ SUMMARY:Old Town Hall Performance Series: Woodwind Quintet\, The US Army B
  and
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T213000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:old-town-hall-performance-series-woodwind-quintet-the-us-arm-20270122@
  fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -247,7 +229,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270125T103000
 DTEND;TZID=America/New_York:20270125T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270125@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -269,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270201T103000
 DTEND;TZID=America/New_York:20270201T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270201@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -291,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:35th Annual Chocolate Lovers Festival (Feb. 5-7\, 2027)
 DTSTART;TZID=America/New_York:20270205T180000
 DTEND;TZID=America/New_York:20270205T200000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:35th-annual-chocolate-lovers-festival-feb-5-7-2027-20270205@fairfax-ci
  ty
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -312,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Old Town Hall Performance Series: Roberta Lea
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T213000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:old-town-hall-performance-series-roberta-lea-20270205@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/2/
  parks-amp-rec/images/cultural-arts/old-town-hall-performance-series/2026
@@ -333,7 +315,7 @@ BEGIN:VEVENT
 SUMMARY:35th Annual Chocolate Lovers Festival (Feb. 5-7\, 2027)
 DTSTART;TZID=America/New_York:20270206T100000
 DTEND;TZID=America/New_York:20270206T170000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:35th-annual-chocolate-lovers-festival-feb-5-7-2027-20270206@fairfax-ci
  ty
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -354,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:35th Annual Chocolate Lovers Festival (Feb. 5-7\, 2027)
 DTSTART;TZID=America/New_York:20270207T120000
 DTEND;TZID=America/New_York:20270207T160000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:35th-annual-chocolate-lovers-festival-feb-5-7-2027-20270207@fairfax-ci
  ty
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
@@ -375,7 +357,7 @@ BEGIN:VEVENT
 SUMMARY:ARTScreen Film Series presents “Woman in Gold"
 DTSTART;TZID=America/New_York:20270212T190000
 DTEND;TZID=America/New_York:20270212T210000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:artscreen-film-series-presents-woman-in-gold-20270212@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/2-12-woman-gold.png?dimension=smallthum
@@ -399,7 +381,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270222T103000
 DTEND;TZID=America/New_York:20270222T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270222@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -421,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:Old Town Hall Performance Series: Kobayashi/Gray Duo
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T213000
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:old-town-hall-performance-series-kobayashi-gray-duo-20270226@fairfax-c
  ity
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/2/
@@ -443,10 +425,33 @@ URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
  al-Arts/Old-Town-Hall-Performance-Series-KobayashiGray-Duo
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Old Town Hall Performance Series: US Air Force Band - Celtic Aire
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T213000
+DTSTAMP:20270102T122726Z
+UID:old-town-hall-performance-series-us-air-force-band-celtic-ai-20270305@
+ fairfax-city
+ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/2/
+ parks-amp-rec/images/cultural-arts/old-town-hall-performance-series/2026
+ –2027-othps-city-web/celtic-aire.png?dimension=smallthumbnail&w=150&h=10
+ 0
+CATEGORIES:Arts & Culture
+DESCRIPTION:Celtic Aire\, the premier folk ensemble of the Air Force\, per
+ forms great classic Irish melodies with refreshing new flavor!\n\nDetails:
+  https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultural-
+ Arts/Old-Town-Hall-Performance-Series-US-Air-Force-Band-Ensemble-Celtic-Ai
+ re
+LOCATION:Old Town Hall\, 3999 University Drive\,  22030
+TRANSP:TRANSPARENT
+URL:https://www.fairfaxva.gov/Events-directory/Parks-and-Recreation/Cultur
+ al-Arts/Old-Town-Hall-Performance-Series-US-Air-Force-Band-Ensemble-Celtic
+ -Aire
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270308T103000
 DTEND;TZID=America/New_York:20270308T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270308@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -468,7 +473,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270322T103000
 DTEND;TZID=America/New_York:20270322T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270322@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -490,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270405T103000
 DTEND;TZID=America/New_York:20270405T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270405@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -512,7 +517,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270419T103000
 DTEND;TZID=America/New_York:20270419T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270419@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -534,7 +539,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270503T103000
 DTEND;TZID=America/New_York:20270503T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270503@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
@@ -556,7 +561,7 @@ BEGIN:VEVENT
 SUMMARY:City of Fairfax Early Childhood Arts Program
 DTSTART;TZID=America/New_York:20270517T103000
 DTEND;TZID=America/New_York:20270517T111500
-DTSTAMP:20270101T135000Z
+DTSTAMP:20270102T122726Z
 UID:city-of-fairfax-early-childhood-arts-program-20270517@fairfax-city
 ATTACH;FMTTYPE=image/jpeg:https://www.fairfaxva.gov/files/assets/city/v/1/
  parks-amp-rec/images/cultural-arts/cultural-arts/cof_earlychildhoodartspro
